@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Creating Optimistic Experiences · Sample course page · Optimistic Labs</title>
+<meta name="description" content="A sample course sales page: pitch, preview, free lesson, FAQ, and checkout." />
+<meta name="robots" content="noindex, nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/brand.css" />
+<link rel="stylesheet" href="assets/demo-course.css" />
+<script src="assets/consent.js"></script>
+</head>
+<body>
+
+<div class="demo-ribbon" role="note"><strong>Sample.</strong> This is a mock-up of a course on a lab page. Names, prices and copy are placeholders, and checkout is not live. <a href="/demo-lab-course">Back to the sample lab page</a></div>
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <a class="nav-logo" href="/" aria-label="Optimistic Labs home"><img src="assets/ol-logo-white.svg" alt="Optimistic Labs" /></a>
+  <nav class="nav-links" aria-label="Primary">
+    <div class="nav-dd" data-dd>
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true" aria-expanded="false">Our Labs
+        <svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dd-panel" aria-label="Our Labs">
+        <div class="nav-dd-grid">
+          <a class="nav-dd-feature" href="/become-a-lab-leader">
+            <img src="assets/ol-mark-white.svg" alt="" />
+            <span class="nav-dd-feature-title">Become a Lab Leader</span>
+            <span class="nav-dd-feature-desc">You bring the expertise, the vision, and the relationships. We bring everything else.</span>
+          </a>
+          <ul class="nav-dd-list">
+            <li><a href="/faith"><span class="nav-dd-item-title">For Faith-based Organizations</span><span class="nav-dd-item-desc">Helping faith-based organizations close the gap between their values and their work.</span></a></li>
+            <li><a href="/democracy"><span class="nav-dd-item-title">For Policymakers</span><span class="nav-dd-item-desc">A strategy studio and activation engine for institutions restoring civic trust.</span></a></li>
+            <li><a href="/impact"><span class="nav-dd-item-title">For Philanthropy &amp; Nonprofits</span><span class="nav-dd-item-desc">Advisory and activation across the full philanthropic ecosystem.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <a href="/about">About</a>
+    <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="sheet" id="sheet" aria-hidden="true">
+  <button class="sheet-x" id="sheetX" aria-label="Close menu">×</button>
+  <div class="sheet-dd" data-sheet-dd>
+    <button class="sheet-dd-trigger" type="button" aria-expanded="false">Our Labs
+      <svg class="sheet-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-dd-panel">
+      <a href="/become-a-lab-leader">Become a Lab Leader</a>
+      <a href="/faith">For Faith-based Organizations</a>
+      <a href="/democracy">For Policymakers</a>
+      <a href="/impact">For Philanthropy &amp; Nonprofits</a>
+    </div>
+  </div>
+  <a href="/about">About</a>
+  <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+</nav>
+
+
+<main>
+  <!-- ===== HERO + BUY BOX ===== -->
+  <section class="cs-hero">
+    <img class="cs-hero-star" src="assets/star.svg" alt="" aria-hidden="true" />
+    <div class="cs-hero-inner">
+      <div>
+        <a class="cs-back" href="/demo-lab-course#courses">&larr; Back to the lab</a>
+        <span class="cs-eyebrow"><img src="assets/star.svg" alt="" />Self-paced course · Optimistic Labs | Faith</span>
+        <h1 class="cs-title">Creating Optimistic Experiences: Facilitation, the <em>Applied Optimism</em> Way</h1>
+        <p class="cs-sub">Design gatherings people remember, using Purpose, Knowledge, and Wonder.</p>
+        <ul class="cs-facts"><li><strong>6</strong> modules</li><li><strong>~3 hrs</strong> of video</li><li><strong>Workbook</strong> included</li><li><strong>Lifetime</strong> access</li></ul>
+      </div>
+      <aside class="cs-buy" id="buy" aria-label="Buy this course">
+        <div class="cs-buy-price"><span class="cs-buy-now">$249</span><span class="cs-buy-was">One-time payment</span></div>
+        <button type="button" class="pill pill-primary cs-buy-btn" data-checkout="individual">Buy the course</button>
+        <button type="button" class="pill pill-outline cs-buy-btn cs-buy-team" data-checkout="team">Team of up to 10 &middot; $899</button>
+        <ul class="cs-buy-list"><li>Instant access in the Optimistic Labs portal</li><li>Workbook and facilitation templates</li><li>Course community and Q&amp;A</li><li>30-day refund</li></ul>
+        <a class="cs-buy-sample" href="#sample">Not ready? Try a free lesson</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== THE PITCH ===== -->
+  <section class="section section--mid reveal" aria-label="The pitch">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Why this course</span>
+    <h2 class="h-sec">The best gatherings are <em class="em-italic">designed</em>, not hoped for.</h2>
+    <p class="lead" style="max-width:64ch">Most of us plan the agenda, the room, and the food, then hope something meaningful happens. This course teaches a repeatable way to design the experience itself, so people leave understanding why they came and wanting to come back.</p>
+    <div class="grid grid-3 pitch-grid">
+      <div class="card"><h3>Purpose</h3><p>Start with what the gathering is for. Every choice after that gets easier.</p></div>
+      <div class="card"><h3>Knowledge</h3><p>Know who is in the room, what they carry, and what they need from the time.</p></div>
+      <div class="card"><h3>Wonder</h3><p>Build in the moment that changes how people see the work and each other.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT PREVIEW (visual) ===== -->
+  <section class="section reveal" aria-label="Inside the course">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Inside the course</span>
+    <h2 class="h-sec" style="max-width:20ch">See what you are <em class="em-italic">getting</em>.</h2>
+    <div class="preview" aria-label="Preview of the course player">
+      <div class="preview-bar"><span></span><span></span><span></span><em>Optimistic Labs portal &middot; Courses</em></div>
+      <div class="preview-body">
+        <div class="preview-main">
+          <div class="preview-video" role="img" aria-label="Video lesson: Purpose, in one sentence">
+            <button type="button" class="preview-play" aria-label="Play preview (sample)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+            <span class="preview-cap">Module 02 &middot; Purpose, in one sentence</span>
+          </div>
+          <div class="preview-tabs"><span class="on">Lesson</span><span>Workbook</span><span>Discussion</span></div>
+          <div class="preview-note"><strong>Try it:</strong> Write the purpose of your next gathering in one sentence. Then cut it in half.</div>
+        </div>
+        <ol class="preview-list" aria-label="Course outline">
+          <li class="done"><span>01</span>Why gatherings fall flat</li>
+          <li class="now"><span>02</span>Purpose</li>
+          <li><span>03</span>Knowledge</li>
+          <li><span>04</span>Wonder</li>
+          <li><span>05</span>Running the room</li>
+          <li><span>06</span>Your first experience</li>
+          <li class="preview-prog"><i style="width:17%"></i></li>
+        </ol>
+      </div>
+    </div>
+    <p class="preview-cap2">Lessons, workbook, and discussion live in one place. Your progress is saved.</p>
+  </section>
+
+  <!-- ===== CURRICULUM ===== -->
+  <section class="section section--mid reveal" aria-label="Curriculum">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What you will learn</span>
+    <h2 class="h-sec">Six modules, <em class="em-italic">one</em> repeatable method.</h2>
+    <ol class="mods">
+<li class="mod"><span class="mod-n">01</span><div><h3>Why gatherings fall flat</h3><p>The gap between the room you planned and the room people feel.</p></div><span class="mod-t">14 min</span></li>
+<li class="mod"><span class="mod-n">02</span><div><h3>Purpose</h3><p>Name what the gathering is for, in one sentence people can repeat.</p></div><span class="mod-t">32 min</span></li>
+<li class="mod"><span class="mod-n">03</span><div><h3>Knowledge</h3><p>Know your people before they arrive, and design for who is really there.</p></div><span class="mod-t">34 min</span></li>
+<li class="mod"><span class="mod-n">04</span><div><h3>Wonder</h3><p>Build in the moments that surprise, move, and connect.</p></div><span class="mod-t">36 min</span></li>
+<li class="mod"><span class="mod-n">05</span><div><h3>Running the room</h3><p>Openings, transitions, and recovery when the plan breaks.</p></div><span class="mod-t">38 min</span></li>
+<li class="mod"><span class="mod-n">06</span><div><h3>Your first experience</h3><p>A guided plan for the next gathering you lead.</p></div><span class="mod-t">28 min</span></li>
+    </ol>
+  </section>
+
+  <!-- ===== FREE SAMPLE ===== -->
+  <section class="sample-band on-dark reveal" id="sample" aria-label="Free lesson">
+    <div class="sample-inner">
+      <div>
+        <span class="eyebrow" style="color:var(--violet-light)"><img class="star" src="assets/star.svg" alt="" />Free lesson</span>
+        <h2>Start with <em class="em-italic">Purpose</em>, free.</h2>
+        <p>Get Module 02 and the matching workbook pages by email. It is about 30 minutes, and you can use it in your next planning meeting.</p>
+      </div>
+      <div class="ho-card">
+        <div id="smHead"><h3 class="ho-card-title">Send me the free lesson</h3><p class="ho-card-sub">Tell us where to send it.</p></div>
+        <form class="form" id="smForm" data-course="creating-optimistic-experiences" data-course-label="Creating Optimistic Experiences (free lesson, demo)" novalidate>
+          <div class="field"><label for="sm-name">Name</label><input id="sm-name" type="text" autocomplete="name" /></div>
+          <div class="field"><label for="sm-email">Email</label><input id="sm-email" type="email" autocomplete="email" /></div>
+          <div class="field hp-field" aria-hidden="true"><label for="sm-hp">Leave this field blank</label><input id="sm-hp" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button type="submit" class="pill pill-primary" id="smSubmit">Send me the free lesson</button>
+          <p class="ho-fine">We will email the lesson and may send the occasional note. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+          <div class="form-error" id="smError" role="alert"><p>Something went wrong. Please try again.</p></div>
+        </form>
+        <div class="ho-done" id="smDone" role="status" tabindex="-1">
+          <h3 class="ho-card-title">Thank you. Check your inbox.</h3>
+          <p>Your free lesson is on its way to <strong id="smDoneEmail"></strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTRUCTOR ===== -->
+  <section class="section reveal" aria-label="Your instructor">
+    <div class="who">
+      <div class="who-ph" aria-hidden="true"><span>LL</span></div>
+      <div>
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Your instructor</span>
+        <h2 class="h-sec" style="font-size:clamp(28px,3.6vw,42px)">Taught by the Lab Leader.</h2>
+        <p class="lead" style="max-width:56ch">A short bio goes here: who they are, the community they serve, and the work behind the method. This is where the lab leader's name, photo, and credibility carry the sale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section--narrow reveal" aria-label="Frequently asked questions">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Questions</span>
+    <h2 class="h-sec">Good to <em class="em-italic">know</em>.</h2>
+    <div class="faq">
+      <details><summary>Who is this course for?</summary><div class="faq-a">Leaders, program staff, and volunteers who plan gatherings: board retreats, community events, conference sessions, congregational programs. No facilitation background is needed.</div></details>
+      <details><summary>How long does it take?</summary><div class="faq-a">About three hours of video across six modules, plus the workbook. Most people finish in two to three weeks. You keep access, so you can come back before every event.</div></details>
+      <details><summary>What happens after I buy?</summary><div class="faq-a">You get an email with a link to set up your account in the Optimistic Labs portal. Your course is waiting there, along with the workbook and the community. It usually takes under two minutes.</div></details>
+      <details><summary>Can I buy it for my team?</summary><div class="faq-a">Yes. Choose the team option for up to ten seats, or email us for a larger group or an in-person session with the Lab Leader.</div></details>
+      <details><summary>What if it is not right for me?</summary><div class="faq-a">Email us within 30 days and we will refund you in full. No questions.</div></details>
+      <details><summary>Do you offer receipts or invoices?</summary><div class="faq-a">Every purchase sends a receipt by email. Organizations that need an invoice or a purchase order can write to us and we will send one.</div></details>
+      <details><summary>Will I be added to a mailing list?</summary><div class="faq-a">If you take the free lesson, we will send it and may follow up now and then with a short note. You can unsubscribe at any time. Buying the course does not add you to anything beyond your course account.</div></details>
+    </div>
+  </section>
+
+  <!-- ===== FINAL BUY ===== -->
+  <section class="band reveal" aria-label="Buy the course">
+    <div class="inner" style="position:relative;z-index:2">
+      <h2>Ready to design your next gathering?</h2>
+      <p>$249 one-time, with instant access and a 30-day refund.</p>
+      <div class="cta-row" style="justify-content:center"><button type="button" class="pill pill-primary" data-checkout="individual">Buy the course</button><a class="pill pill-outline on-dark-outline" href="#sample">Try a free lesson</a></div>
+    </div>
+  </section>
+</main>
+
+<!-- sticky mobile buy bar -->
+<div class="cs-sticky" id="csSticky"><span><strong>$249</strong> &middot; Creating Optimistic Experiences</span><button type="button" class="pill pill-primary" data-checkout="individual">Buy</button></div>
+
+<!-- demo checkout explainer (stands in for Stripe Checkout) -->
+<dialog class="demo-dialog" id="demoCheckout" aria-labelledby="dcTitle">
+  <form method="dialog">
+    <h2 id="dcTitle">This is where Stripe Checkout opens.</h2>
+    <p>In the live version, this button sends the buyer to a secure Stripe-hosted payment page. After they pay, they get an email to set up their Optimistic Labs portal account, and the course is waiting for them.</p>
+    <ol class="dc-steps"><li>Buyer pays on Stripe (card, Apple Pay, Google Pay).</li><li>Stripe tells the portal the payment succeeded.</li><li>The portal creates the account and grants the course.</li><li>A welcome email links them straight in.</li></ol>
+    <button class="pill pill-primary" value="close">Close</button>
+  </form>
+</dialog>
+
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-site-footer></footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/demo-course.js"></script>
+</body>
+</html>
