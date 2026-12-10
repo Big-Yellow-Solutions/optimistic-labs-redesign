@@ -20,6 +20,16 @@
 .who-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;max-width:64ch}
 .who-list li{position:relative;padding-left:22px;font-size:17px;line-height:1.6;color:var(--ink-soft)}
 .who-list li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--violet)}
+.pod-band{max-width:none;background:var(--violet-pale);padding:0}
+.pod-band .inner{max-width:1080px;margin:0 auto;padding:80px 32px}
+.pod-card{display:grid;grid-template-columns:1.2fr .8fr;align-items:stretch;background:var(--card);border:1px solid var(--hair);border-radius:20px;overflow:hidden;margin-top:36px}
+.pod-cover{display:block;width:100%;height:auto;aspect-ratio:926/506;object-fit:cover}
+.pod-body{padding:24px 36px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
+.pod-body h3{font-size:clamp(24px,2.4vw,32px);line-height:1.12;margin:0}
+.pod-by{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.pod-body p{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0;max-width:40ch}
+.pod-body .pill{margin-top:10px}
+@media (max-width:820px){.pod-card{grid-template-columns:1fr}.pod-body{padding:28px 24px 32px}}
 .team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
 .team-grid .leader-name{margin-top:0}
 .team-grid .leader-photo-lg a{position:absolute;inset:0;display:block}
@@ -235,6 +245,24 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== PODCAST (prototype for review with Bob: card is not linked yet; swap in the show URL and latest-episode details) ===== -->
+  <section class="section pod-band reveal" aria-label="Curious Data podcast">
+    <div class="inner">
+      <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />The podcast</span>
+      <h2 class="h-sec" style="margin:0">Curious <em class="em-italic">Data</em>, hosted by Bob.</h2>
+      <article class="pod-card">
+        <img class="pod-cover" src="assets/curious-data-cover.jpg" alt="Curious Data episode cover: The Future of Data Analysts" width="926" height="506" />
+        <div class="pod-body">
+          <span class="chip">Latest episode</span>
+          <h3>The Future of Data Analysts</h3>
+          <span class="pod-by">With Robert Lytle</span>
+          <p>Conversations about where data comes from, who trusts it and what AI changes.</p>
+          <a class="pill pill-primary">Listen to Curious Data</a>
+        </div>
+      </article>
     </div>
   </section>
 
