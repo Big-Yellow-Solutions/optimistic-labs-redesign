@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Data &amp; AI Lab | Optimistic Labs</title>
+<meta name="description" content="Find the data your AI depends on and adopt AI the correct way. Data sourcing strategy, AI readiness and AI governance from Optimistic Labs." />
+<!-- Unlisted preview: not linked anywhere, not in any sitemap or robots.txt, and kept out of search results. Remove the robots/referrer tags below only when the page is ready to launch. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="referrer" content="no-referrer" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/brand.css" />
+<style>
+.hero-light .inner2{grid-template-columns:1fr;max-width:1080px}
+.hero-light .lead{max-width:58ch}
+.who-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;max-width:64ch}
+.who-list li{position:relative;padding-left:22px;font-size:17px;line-height:1.6;color:var(--ink-soft)}
+.who-list li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--violet)}
+.cred{margin-top:28px;padding-top:22px;border-top:1px solid var(--hair);font-size:16px;line-height:1.6;color:var(--warm-gray);max-width:64ch}
+.team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
+.team-grid .leader-name{margin-top:0}
+@media (max-width:820px){.team-grid{grid-template-columns:1fr;gap:32px}.team-grid .leader-photo-lg{max-width:420px}}
+</style>
+<script src="assets/consent.js"></script>
+</head>
+<body>
+
+<!-- ===== NAV (same as every other page; deliberately no link to this page) ===== -->
+<header class="nav">
+  <a class="nav-logo" href="/" aria-label="Optimistic Labs home"><img src="assets/ol-logo-white.svg" alt="Optimistic Labs" /></a>
+  <nav class="nav-links" aria-label="Primary">
+    <div class="nav-dd" data-dd>
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true" aria-expanded="false">Our Labs
+        <svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dd-panel" aria-label="Our Labs">
+        <div class="nav-dd-grid">
+          <a class="nav-dd-feature" href="/become-a-lab-leader">
+            <img src="assets/ol-mark-white.svg" alt="" />
+            <span class="nav-dd-feature-title">Become a Lab Leader</span>
+            <span class="nav-dd-feature-desc">You bring the expertise, the vision, and the relationships. We bring everything else.</span>
+          </a>
+          <ul class="nav-dd-list">
+            <li><a href="/faith"><span class="nav-dd-item-title">For Faith-based Organizations</span><span class="nav-dd-item-desc">Helping faith-based organizations close the gap between their values and their work.</span></a></li>
+            <li><a href="/democracy"><span class="nav-dd-item-title">For Policymakers</span><span class="nav-dd-item-desc">A strategy studio and activation engine for institutions restoring civic trust.</span></a></li>
+            <li><a href="/impact"><span class="nav-dd-item-title">For Philanthropy &amp; Nonprofits</span><span class="nav-dd-item-desc">Advisory and activation across the full philanthropic ecosystem.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <a href="/about">About</a>
+    <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="sheet" id="sheet" aria-hidden="true">
+  <button class="sheet-x" id="sheetX" aria-label="Close menu">×</button>
+  <div class="sheet-dd" data-sheet-dd>
+    <button class="sheet-dd-trigger" type="button" aria-expanded="false">Our Labs
+      <svg class="sheet-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-dd-panel">
+      <a href="/become-a-lab-leader">Become a Lab Leader</a>
+      <a href="/faith">For Faith-based Organizations</a>
+      <a href="/democracy">For Policymakers</a>
+      <a href="/impact">For Philanthropy &amp; Nonprofits</a>
+    </div>
+  </div>
+  <a href="/about">About</a>
+  <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+</nav>
+
+<main>
+  <!-- ===== 1. HERO ===== -->
+  <section class="hero-light" aria-label="Data &amp; AI Lab">
+    <div class="inner2">
+      <div class="hero-copy">
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Data &amp; AI Lab</span>
+        <h1 class="display" style="font-size:clamp(38px,5.2vw,60px);max-width:18ch">Your AI is only as good as the <em class="em-italic">data</em> behind it.</h1>
+        <p class="lead">The Data &amp; AI Lab helps companies find the data their decisions depend on and adopt AI the correct way. Not with hype. Not with fear.</p>
+        <div class="cta-row"><a class="pill pill-primary" data-book>Connect with Bob</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2. WHO WE WORK WITH ===== -->
+  <section class="section section--mid reveal" aria-label="Who we work with">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Who We Work With</span>
+    <h2 class="h-sec">Built for companies already <em class="em-italic">in motion</em>.</h2>
+    <p class="lead" style="max-width:64ch">Most companies aren't deciding whether to use AI. They already are. The harder questions sit underneath it: Where does our data come from? Can we trust it? Are we using AI in a way that will hold up?</p>
+    <p class="lead" style="max-width:64ch;margin-top:16px">The companies we work with know there's a gap between what their data and AI could do and what it's doing now. They want a partner who has worked inside the data industry, not just around it.</p>
+    <p class="lead" style="max-width:64ch;margin-top:16px">We work with:</p>
+    <ul class="who-list">
+      <li>Banks, credit unions and lenders</li>
+      <li>Credit, risk and business-data companies</li>
+      <li>Larger organizations in logistics, marketing and other sectors already putting AI to work</li>
+    </ul>
+    <p class="cred">Our team has launched credit bureaus, built data products and founded and sold a data company, with more than 20 years inside the credit and business-data world.</p>
+  </section>
+
+  <!-- ===== 3. WHAT WE DO ===== -->
+  <section class="section reveal" aria-label="What we do">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What We Do</span>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:16ch;margin:0 0 48px">Three ways we can work with <em class="em-italic">you</em>.</h2>
+    <div class="svc">
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">01</span>
+          <h3>Data Sourcing Strategy</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>Every model, forecast and AI tool runs on data someone had to find, buy and trust. We help you decide where the data for your AI and your business should come from, what it's worth and how to bring it in. Banking and credit first, with deep reach into logistics and marketing.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">02</span>
+          <h3>AI Readiness Assessment</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>A clear-eyed look at where your organization stands with AI, where it could be and where it shouldn't go. Then we help you build and deliver against that scope, so the assessment doesn't end as a slide deck.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">03</span>
+          <h3>AI Governance &amp; Risk</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>AI carries real risks. We help you name them and put the guardrails, policies and practices in place to use it the correct way. Risk becomes a reason to adopt well, not a reason to stand still.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== 4. HOW WE'RE DIFFERENT ===== -->
+  <section class="section--principles reveal" aria-label="How we're different">
+    <div class="principles-grid">
+      <div class="principles-intro">
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />How We're Different</span>
+        <h2 class="h-sec" style="font-size:clamp(34px,4vw,52px);line-height:1.06;letter-spacing:-0.02em;margin:0 0 20px">Principles we work <em class="em-italic">by</em>.</h2>
+        <p style="font-size:17px;line-height:1.6;color:var(--ink-soft);max-width:38ch">These aren't a method we impose. They're what we believe good data and AI work requires.</p>
+      </div>
+      <div>
+        <div class="principle-row">
+          <span class="principle-index">01</span>
+          <div>
+            <h3>Start with the source</h3>
+            <p>Every AI decision traces back to the data underneath it. We begin there, because that's where most problems begin.</p>
+          </div>
+        </div>
+        <div class="principle-row">
+          <span class="principle-index">02</span>
+          <div>
+            <h3>Real building experience</h3>
+            <p>Our recommendations come from what works, not what sounds good in a pitch.</p>
+          </div>
+        </div>
+        <div class="principle-row">
+          <span class="principle-index">03</span>
+          <div>
+            <h3>Neither hype nor fear</h3>
+            <p>We don't sell a risk-free story, and we don't sell a doom story. We help you find the correct way to adopt AI to meet your needs.</p>
+          </div>
+        </div>
+        <div class="principle-row">
+          <span class="principle-index">04</span>
+          <div>
+            <h3>The right expert on every piece</h3>
+            <p>Our team brings decades of experience inside credit bureaus, banks and business-data companies, plus a bench of specialists from data governance to modeling. We put the right expert on each piece and stay accountable until the work lands.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. OUR TEAM ===== -->
+  <section class="section reveal" aria-label="Our team">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Our Team</span>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;margin:0 0 48px">The people behind the <em class="em-italic">work</em>.</h2>
+    <div class="team-grid">
+      <div class="leader-photo-lg">
+        <!-- TODO: wrap this image in <a href="BOB'S LINKEDIN URL" target="_blank" rel="noopener" aria-label="Bob Lytle on LinkedIn"> once the profile URL is confirmed. -->
+        <img src="assets/bob-lytle.jpg" alt="Bob Lytle" width="640" height="800" />
+      </div>
+      <div class="leader-col">
+        <h3 class="leader-name">Bob Lytle</h3>
+        <div class="leader-role">Lab Leader</div>
+        <p class="leader-bio">Bob Lytle is a data executive and founder with more than 20 years in credit and business data. At TransUnion, he launched credit bureaus in five international markets and later served as CIO for Canada. He went on to found Rel8ed Analytics, a global business-data company acquired by Coface, a leader in trade credit insurance. Bob now advises global data companies and hosts the Curious Data podcast. He lives in the Chicago area.</p>
+        <div class="leader-stats">
+          <div class="leader-stat"><div class="leader-stat-value">20+</div><div class="leader-stat-label">years in credit and business data</div></div>
+          <div class="leader-stat"><div class="leader-stat-value">5</div><div class="leader-stat-label">credit bureaus launched, from Russia to India</div></div>
+          <div class="leader-stat"><div class="leader-stat-value">1</div><div class="leader-stat-label">exit: Rel8ed Analytics, acquired by Coface</div></div>
+        </div>
+        <a class="pill pill-outline leader-cta" data-book>Connect with Bob
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. CLOSING CTA ===== -->
+  <section class="band reveal" aria-label="Let's start with a conversation">
+    <div class="inner" style="position:relative;z-index:2">
+      <h2>Let's start with a conversation.</h2>
+      <p>Tell us where your data comes from, where your AI is headed and what's slowing you down. We'll give you an honest read on what we see. No pitch.</p>
+      <div class="cta-row" style="justify-content:center"><a class="pill pill-primary" data-book>Connect with Bob</a></div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-site-footer></footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
