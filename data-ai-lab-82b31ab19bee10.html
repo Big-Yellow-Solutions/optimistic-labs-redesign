@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Data &amp; AI Lab | Optimistic Labs</title>
+<title>Optimistic Labs | Data &amp; AI</title>
 <meta name="description" content="Find the data your AI depends on and adopt AI the correct way. Data sourcing strategy, AI readiness and AI governance from Optimistic Labs." />
 <!-- Unlisted preview: not linked anywhere, not in any sitemap or robots.txt, and kept out of search results. Remove the robots/referrer tags below only when the page is ready to launch. -->
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
@@ -20,7 +20,9 @@
 .who-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;max-width:64ch}
 .who-list li{position:relative;padding-left:22px;font-size:17px;line-height:1.6;color:var(--ink-soft)}
 .who-list li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--violet)}
-.cred{margin-top:28px;padding-top:22px;border-top:1px solid var(--hair);font-size:16px;line-height:1.6;color:var(--warm-gray);max-width:64ch}
+.cred-band{background:var(--violet-deep);color:#fff;padding:56px 32px}
+.cred-band p{max-width:1080px;margin:0 auto;font-size:clamp(24px,3.2vw,38px);font-weight:600;line-height:1.25;letter-spacing:-0.02em;color:#fff}
+.cred-band .em-italic{font-size:1.08em}
 .team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
 .team-grid .leader-name{margin-top:0}
 .team-grid .leader-photo-lg a{position:absolute;inset:0;display:block}
@@ -77,18 +79,23 @@
 
 <main>
   <!-- ===== 1. HERO ===== -->
-  <section class="hero-light" aria-label="Data &amp; AI Lab">
+  <section class="hero-light" aria-label="Optimistic Labs | Data &amp; AI">
     <div class="inner2">
       <div class="hero-copy">
-        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Data &amp; AI Lab</span>
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Optimistic Labs | Data &amp; AI</span>
         <h1 class="display" style="font-size:clamp(38px,5.2vw,60px);max-width:18ch">Your AI is only as good as the <em class="em-italic">data</em> behind it.</h1>
-        <p class="lead">The Data &amp; AI Lab helps companies find the data their decisions depend on and adopt AI the correct way. Not with hype. Not with fear.</p>
+        <p class="lead">Optimistic Labs | Data &amp; AI helps companies find the data their decisions depend on and adopt AI the correct way. Not with hype. Not with fear.</p>
         <div class="cta-row"><a class="pill pill-primary" data-book>Connect with Bob</a></div>
       </div>
       <div class="people-photo">
         <img src="assets/data-ai-lab-hero.jpg" alt="A presenter at a whiteboard leading a working session with four colleagues around a table" />
       </div>
     </div>
+  </section>
+
+  <!-- ===== CREDIBILITY CALLOUT ===== -->
+  <section class="cred-band reveal" aria-label="Our experience">
+    <p>Our team has launched credit bureaus, built data products and founded and sold a data company, with more than <em class="em-italic">20 years</em> inside the credit and business-data world.</p>
   </section>
 
   <!-- ===== 2. WHO WE WORK WITH ===== -->
@@ -103,14 +110,13 @@
       <li>Credit, risk and business-data companies</li>
       <li>Larger organizations in logistics, marketing and other sectors already putting AI to work</li>
     </ul>
-    <p class="cred">Our team has launched credit bureaus, built data products and founded and sold a data company, with more than 20 years inside the credit and business-data world.</p>
   </section>
 
   <!-- ===== 3. WHAT WE DO ===== -->
   <section class="section reveal" aria-label="What we do">
     <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What We Do</span>
-    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:16ch;margin:0 0 48px">Three ways we can work with <em class="em-italic">you</em>.</h2>
-    <div class="svc">
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:16ch;margin:0 0 48px">Four ways we can work with <em class="em-italic">you</em>.</h2>
+    <div class="svc svc--4">
       <article class="svc-card">
         <div class="svc-card-head">
           <span class="svc-index">01</span>
@@ -123,6 +129,15 @@
       <article class="svc-card">
         <div class="svc-card-head">
           <span class="svc-index">02</span>
+          <h3>Sales &amp; Growth Data</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>Targeting, modeling and new-customer acquisition data, plus the systems that put it to work.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">03</span>
           <h3>AI Readiness Assessment</h3>
         </div>
         <div class="svc-card-body">
@@ -131,7 +146,7 @@
       </article>
       <article class="svc-card">
         <div class="svc-card-head">
-          <span class="svc-index">03</span>
+          <span class="svc-index">04</span>
           <h3>AI Governance &amp; Risk</h3>
         </div>
         <div class="svc-card-body">
