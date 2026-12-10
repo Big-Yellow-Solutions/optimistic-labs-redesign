@@ -104,6 +104,8 @@ p{max-width:64ch}
 .nav-dd-feature img{width:30px;height:30px;margin-bottom:26px}
 .nav-dd-feature-title{font-family:var(--head);font-weight:700;font-size:17px;line-height:1.2;color:#fff}
 .nav-dd-feature-desc{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.82)}
+.nav-dd-panel--list{width:360px}
+.nav-dd-grid--single{grid-template-columns:1fr}
 .nav-dd-list{list-style:none;display:flex;flex-direction:column;justify-content:center}
 .nav-dd-list a{display:block;border-radius:10px;padding:11px 12px;transition:background .18s}
 .nav-dd-list a:hover,.nav-dd-list a:focus-visible{background:var(--violet-pale)}
