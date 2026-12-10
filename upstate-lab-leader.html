@@ -28,14 +28,13 @@
 .up-sec{padding:88px 32px}
 .up-sec h2{font-size:clamp(32px,4.2vw,48px);line-height:1.06;letter-spacing:-0.02em;margin:0 0 20px}
 .up-hero{background:var(--violet-deep);color:#fff;padding:72px 32px 84px}
-.up-hero .up-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.up-hero .up-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:stretch}
 .up-hero h1{color:#fff;font-size:clamp(38px,5vw,60px);line-height:1.04;letter-spacing:-0.025em;margin:0 0 22px}
 .up-hero .lead{color:rgba(255,255,255,.86);max-width:52ch;margin:0 0 30px;font-size:18.5px}
 .up-hero .cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
 .up-link{color:#fff;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
-.up-photo{margin:0}
-.up-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:24px;border:1px solid rgba(255,255,255,.2)}
-.up-photo figcaption{margin-top:14px;font-size:13px;line-height:1.55;color:rgba(255,255,255,.8)}
+.up-photo{margin:0;position:relative;min-height:340px;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.2)}
+.up-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .up-facts{background:#fff;border-bottom:1px solid var(--hair)}
 .up-facts .up-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:26px 32px}
 .up-fact-label{display:block;font-size:12px;color:var(--warm-gray);margin-bottom:4px}
@@ -73,6 +72,7 @@
   .up-hero .up-wrap,.up-opp,.up-who,.up-apply .up-wrap{grid-template-columns:1fr;gap:36px}
   .up-facts .up-wrap{grid-template-columns:repeat(2,1fr)}
   .up-role{grid-template-columns:1fr}
+  .up-photo{min-height:0;aspect-ratio:5/4}
   .up-sec{padding:64px 22px}.up-hero{padding:48px 22px 60px}.up-apply{padding:64px 22px}
 }
 </style>
@@ -164,7 +164,6 @@
       </div>
       <figure class="up-photo">
         <img src="assets/lab-leaders/upstate-lab.jpg" alt="Brick office buildings and tree-lined streets in an upstate New York downtown" width="1600" height="1067" />
-        <figcaption>Our first place-based lab, rooted in the Buffalo to Syracuse corridor and Central New York.</figcaption>
       </figure>
     </div>
   </section>
