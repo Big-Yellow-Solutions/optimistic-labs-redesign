@@ -21,6 +21,13 @@
 .who-list li{position:relative;padding-left:22px;font-size:17px;line-height:1.6;color:var(--ink-soft)}
 .who-list li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--violet)}
 .who-list strong{color:var(--ink);font-weight:600}
+.help-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px}
+.help-item{border-top:1px solid var(--hair);padding:28px 0 8px}
+.help-icon{width:44px;height:44px;display:block;color:var(--violet);margin-bottom:22px}
+.help-item h3{font-size:clamp(19px,1.7vw,22px);line-height:1.2;letter-spacing:-.01em;margin:0 0 12px}
+.help-item p{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0}
+@media (max-width:1000px){.help-grid{grid-template-columns:repeat(2,1fr);gap:16px 32px}}
+@media (max-width:560px){.help-grid{grid-template-columns:1fr}}
 .note{max-width:64ch;margin:40px 0 0;font-size:16px;line-height:1.65;color:var(--ink-soft)}
 .note strong{color:var(--ink);font-weight:600}
 .team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
@@ -132,12 +139,28 @@
   <section class="section reveal" aria-label="What we help with">
     <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we help with</span>
     <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Four problems we <em class="em-italic">solve</em>.</h2>
-    <ul class="who-list" style="margin-top:0">
-      <li><strong>Unlock growth and scale.</strong> Find what is holding growth back and align strategic priorities with execution.</li>
-      <li><strong>Improve operational effectiveness.</strong> Address inefficiencies, capacity bottlenecks and gaps in your operating model.</li>
-      <li><strong>Optimize how work gets done.</strong> Decide where automation, AI augmentation and human expertise deliver the most value.</li>
-      <li><strong>Build organizational readiness.</strong> Align workforce capabilities, roles and skills with what the business needs next.</li>
-    </ul>
+    <div class="help-grid">
+      <div class="help-item">
+        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40h32"/><path d="M12 40V30M22 40V23M32 40V16"/><path d="M12 22l9-8 7 5 11-11"/><path d="M33 8h6v6"/></svg>
+        <h3>Unlock growth and scale.</h3>
+        <p>Find what is holding growth back and align strategic priorities with execution.</p>
+      </div>
+      <div class="help-item">
+        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 33a16 16 0 1 1 32 0"/><path d="M24 33l8-11"/><circle cx="24" cy="33" r="2" fill="currentColor" stroke="none"/><path d="M12 33h2.6M33.4 33H36M24 17.4V20M14.3 23.6l1.9 1.9M33.7 23.6l-1.9 1.9"/><path d="M8 40h32"/></svg>
+        <h3>Improve operational effectiveness.</h3>
+        <p>Address inefficiencies, capacity bottlenecks and gaps in your operating model.</p>
+      </div>
+      <div class="help-item">
+        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="24" r="3.5"/><path d="M13.5 24H20"/><path d="M20 24l8-9h6M20 24l8 9h6"/><rect x="34" y="11" width="6" height="8" rx="1"/><rect x="34" y="29" width="6" height="8" rx="1"/></svg>
+        <h3>Optimize how work gets done.</h3>
+        <p>Decide where automation, AI augmentation and human expertise deliver the most value.</p>
+      </div>
+      <div class="help-item">
+        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="19" cy="15" r="5.5"/><path d="M8 38v-3a9 9 0 0 1 9-9h4"/><circle cx="35" cy="32" r="8"/><path d="M31.2 32.2l2.7 2.7 4.9-5.4"/></svg>
+        <h3>Build organizational readiness.</h3>
+        <p>Align workforce capabilities, roles and skills with what the business needs next.</p>
+      </div>
+    </div>
   </section>
 
   <!-- ===== WHAT WE OFFER ===== -->
@@ -174,44 +197,6 @@
         </div>
       </article>
     </div>
-  </section>
-
-  <!-- ===== HOW WE WORK ===== -->
-  <section class="section reveal" aria-label="How we work">
-    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />How we work</span>
-    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Ninety days, from diagnosis to a plan you can <em class="em-italic">run</em>.</h2>
-    <p class="lead" style="max-width:64ch;margin:-24px 0 40px">We start with the business outcome and work backward to the organizational changes it requires.</p>
-    <div class="svc">
-      <article class="svc-card">
-        <div class="svc-card-head">
-          <span class="svc-index">30</span>
-          <h3>Diagnose</h3>
-        </div>
-        <div class="svc-card-body">
-          <p>First 30 days. We combine leadership and frontline insight with business data to identify and quantify constraints, assess readiness and set baselines.</p>
-        </div>
-      </article>
-      <article class="svc-card">
-        <div class="svc-card-head">
-          <span class="svc-index">60</span>
-          <h3>Align and design</h3>
-        </div>
-        <div class="svc-card-body">
-          <p>By day 60. We agree on priorities and owners, co-design interventions, workflows and capability needs, and define success measures.</p>
-        </div>
-      </article>
-      <article class="svc-card">
-        <div class="svc-card-head">
-          <span class="svc-index">90</span>
-          <h3>Ready to execute</h3>
-        </div>
-        <div class="svc-card-body">
-          <p>By day 90. You receive a transformation playbook and phased roadmap with priorities, ownership, resource requirements, success measures and governance. Where feasible, we support early implementation to test the recommendations.</p>
-        </div>
-      </article>
-    </div>
-    <p class="note"><strong>Measuring success.</strong> We set baseline metrics, define target outcomes and identify leading indicators. Measures may include margin, conversion, capacity, cycle time, quality or workforce readiness. Results depend on implementation, readiness, resources and client commitment.</p>
-    <p class="note" style="margin-top:20px"><strong>Scope.</strong> The lab leads diagnosis, prioritization, operating model and work redesign, and execution guidance. We may also provide or coordinate other services through specialist advisors and qualified partners. Technology implementation, legal advice, recruiting and technical training are scoped separately.</p>
   </section>
 
   <!-- ===== HOW WE'RE DIFFERENT ===== -->
