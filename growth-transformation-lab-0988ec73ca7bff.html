@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Optimistic Labs | Growth &amp; Transformation</title>
+<meta name="description" content="Optimistic Labs | Growth &amp; Transformation helps organizations grow, scale and adapt by optimizing how people, processes and technology work together." />
+<!-- Unlisted preview: not linked anywhere, not in any sitemap or robots.txt, and kept out of search results. No canonical or social tags on purpose, so the URL is not repeated anywhere. Remove the robots/referrer tags below only when the page is ready to launch. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="referrer" content="no-referrer" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/brand.css" />
+<style>
+.hero-light .inner2{align-items:stretch}
+.hero-light .people-photo{aspect-ratio:auto}
+@media (max-width:820px){.hero-light .people-photo{aspect-ratio:5/4}}
+.who-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px;max-width:64ch}
+.who-list li{position:relative;padding-left:22px;font-size:17px;line-height:1.6;color:var(--ink-soft)}
+.who-list li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--violet)}
+.who-list strong{color:var(--ink);font-weight:600}
+.note{max-width:64ch;margin:40px 0 0;font-size:16px;line-height:1.65;color:var(--ink-soft)}
+.note strong{color:var(--ink);font-weight:600}
+.team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
+.team-grid .leader-name{margin-top:0}
+.team-grid .leader-bio+.leader-bio{margin-top:14px}
+@media (max-width:820px){.team-grid{grid-template-columns:1fr;gap:32px}.team-grid .leader-photo-lg{max-width:420px}}
+</style>
+<script src="assets/consent.js"></script>
+</head>
+<!-- ===== NAV (same as every other page; deliberately no link to this page) ===== -->
+<header class="nav">
+  <a class="nav-logo" href="/" aria-label="Optimistic Labs home"><img src="assets/ol-logo-white.svg" alt="Optimistic Labs" /></a>
+  <nav class="nav-links" aria-label="Primary">
+    <div class="nav-dd" data-dd>
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true" aria-expanded="false">Our Labs
+        <svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dd-panel" aria-label="Our Labs">
+        <div class="nav-dd-grid">
+          <a class="nav-dd-feature" href="/become-a-lab-leader">
+            <img src="assets/ol-mark-white.svg" alt="" />
+            <span class="nav-dd-feature-title">Become a Lab Leader</span>
+            <span class="nav-dd-feature-desc">You bring the expertise, the vision, and the relationships. We bring everything else.</span>
+          </a>
+          <ul class="nav-dd-list">
+            <li><a href="/faith"><span class="nav-dd-item-title">Optimistic Labs | Faith</span><span class="nav-dd-item-desc">Helping faith-based organizations close the gap between their values and their work.</span></a></li>
+            <li><a href="/democracy"><span class="nav-dd-item-title">Optimistic Labs | Democracy</span><span class="nav-dd-item-desc">A strategy studio and activation engine for institutions restoring civic trust.</span></a></li>
+            <li><a href="/impact"><span class="nav-dd-item-title">Optimistic Labs | Impact</span><span class="nav-dd-item-desc">Advisory and activation across the full philanthropic ecosystem.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="nav-dd" data-dd>
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true" aria-expanded="false">Who We Serve
+        <svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dd-panel nav-dd-panel--list" aria-label="Who We Serve">
+        <div class="nav-dd-grid nav-dd-grid--single">
+          <ul class="nav-dd-list">
+            <li><a href="/faith"><span class="nav-dd-item-title">For Faith-based Organizations</span><span class="nav-dd-item-desc">Helping faith-based organizations close the gap between their values and their work.</span></a></li>
+            <li><a href="/democracy"><span class="nav-dd-item-title">For Policymakers</span><span class="nav-dd-item-desc">A strategy studio and activation engine for institutions restoring civic trust.</span></a></li>
+            <li><a href="/impact"><span class="nav-dd-item-title">For Philanthropy &amp; Nonprofits</span><span class="nav-dd-item-desc">Advisory and activation across the full philanthropic ecosystem.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <a href="/about">About</a>
+    <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="sheet" id="sheet" aria-hidden="true">
+  <button class="sheet-x" id="sheetX" aria-label="Close menu">×</button>
+  <div class="sheet-dd" data-sheet-dd>
+    <button class="sheet-dd-trigger" type="button" aria-expanded="false">Our Labs
+      <svg class="sheet-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-dd-panel">
+      <a href="/become-a-lab-leader">Become a Lab Leader</a>
+      <a href="/faith">Optimistic Labs | Faith</a>
+      <a href="/democracy">Optimistic Labs | Democracy</a>
+      <a href="/impact">Optimistic Labs | Impact</a>
+    </div>
+  </div>
+  <div class="sheet-dd" data-sheet-dd>
+    <button class="sheet-dd-trigger" type="button" aria-expanded="false">Who We Serve
+      <svg class="sheet-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-dd-panel">
+      <a href="/faith">For Faith-based Organizations</a>
+      <a href="/democracy">For Policymakers</a>
+      <a href="/impact">For Philanthropy &amp; Nonprofits</a>
+    </div>
+  </div>
+  <a href="/about">About</a>
+  <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+</nav>
+
+<main>
+  <!-- ===== HERO ===== -->
+  <section class="hero-light" aria-label="Optimistic Labs | Growth &amp; Transformation">
+    <div class="inner2">
+      <div class="hero-copy">
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Optimistic Labs | Growth &amp; Transformation</span>
+        <h1 class="display" style="font-size:clamp(38px,5.2vw,60px)">Growth stalls where people, process and technology stop <em class="em-italic">working together</em>.</h1>
+        <p class="lead">Optimistic Labs | Growth &amp; Transformation helps organizations grow, scale and adapt by optimizing how people, processes and technology work together.</p>
+        <div class="cta-row"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
+      </div>
+      <div class="people-photo">
+        <img src="assets/data-ai-lab-hero.jpg" alt="A presenter at a whiteboard leading a working session with four colleagues around a table" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHO WE WORK WITH ===== -->
+  <section class="section section--mid reveal" aria-label="Who we work with">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Who we work with</span>
+    <h2 class="h-sec">Built for organizations that have outgrown how they <em class="em-italic">work</em>.</h2>
+    <p class="lead" style="max-width:64ch">The operating model, skills, processes and tools that once made you successful may no longer support where you're headed. It shows up as stalled growth, falling efficiency, capacity limits, skills gaps or trouble keeping pace with new technology. We partner with leaders to find the constraint underneath and fix it.</p>
+    <p class="lead" style="max-width:64ch;margin-top:16px">Three groups we serve:</p>
+    <ul class="who-list">
+      <li><strong>Growth and scale.</strong> Technology-enabled professional services firms with $5M&ndash;$50M in revenue (our initial focus is $5M&ndash;$25M): IT services, digital and AI consultancies, systems integrators and software engineering firms. We typically work with founders, CEOs, managing partners and COOs facing stalled growth, margin pressure, capacity constraints or competing priorities.</li>
+      <li><strong>Workforce transformation.</strong> Mid-size nonprofits, health and human services providers and mission-driven companies, roughly 50&ndash;1,000 staff, facing AI-driven changes to work, capability gaps, stalled adoption or loss of institutional knowledge. Workforce-sector nonprofits are also a fit when programs need to adapt to changing labor markets.</li>
+      <li><strong>Funders.</strong> Foundations investing in workforce development can sponsor engagements or cohorts for their grantees.</li>
+    </ul>
+  </section>
+
+  <!-- ===== WHAT WE HELP WITH ===== -->
+  <section class="section reveal" aria-label="What we help with">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we help with</span>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Four problems we <em class="em-italic">solve</em>.</h2>
+    <ul class="who-list" style="margin-top:0">
+      <li><strong>Unlock growth and scale.</strong> Find what is holding growth back and align strategic priorities with execution.</li>
+      <li><strong>Improve operational effectiveness.</strong> Address inefficiencies, capacity bottlenecks and gaps in your operating model.</li>
+      <li><strong>Optimize how work gets done.</strong> Decide where automation, AI augmentation and human expertise deliver the most value.</li>
+      <li><strong>Build organizational readiness.</strong> Align workforce capabilities, roles and skills with what the business needs next.</li>
+    </ul>
+  </section>
+
+  <!-- ===== WHAT WE OFFER ===== -->
+  <section class="section reveal" aria-label="What we offer">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we offer</span>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Three ways to <em class="em-italic">start</em>.</h2>
+    <p class="lead" style="max-width:64ch;margin:-24px 0 40px">Enter at the point that fits where you are.</p>
+    <div class="svc">
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">01</span>
+          <h3>Diagnostic</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>We identify and assess the constraints limiting your performance: strategic priorities, operating models, workflows, workforce capabilities, skills gaps and technology readiness. We assess current performance, quantify opportunities where possible, and rank recommendations by business value and readiness.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">02</span>
+          <h3>Transformation engagement</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>We turn diagnostic findings into leadership-aligned priorities and an actionable Transformation Playbook. Depending on the challenge, that can include operating model redesign, workflow optimization, roles and responsibilities, upskilling and reskilling pathways, and technology adoption strategy. The playbook includes a phased roadmap, clear ownership, resource needs, success measures and governance.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">03</span>
+          <h3>Fractional transformation leadership</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>Ongoing leadership to guide implementation, align teams across functions, resolve dependencies, support workforce transitions, track progress and correct course. Workshops, knowledge capture sprints, workforce readiness assessments and AI pilot design and review are also available on their own or alongside an engagement.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== HOW WE WORK ===== -->
+  <section class="section reveal" aria-label="How we work">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />How we work</span>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Ninety days, from diagnosis to a plan you can <em class="em-italic">run</em>.</h2>
+    <p class="lead" style="max-width:64ch;margin:-24px 0 40px">We start with the business outcome and work backward to the organizational changes it requires.</p>
+    <div class="svc">
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">30</span>
+          <h3>Diagnose</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>First 30 days. We combine leadership and frontline insight with business data to identify and quantify constraints, assess readiness and set baselines.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">60</span>
+          <h3>Align and design</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>By day 60. We agree on priorities and owners, co-design interventions, workflows and capability needs, and define success measures.</p>
+        </div>
+      </article>
+      <article class="svc-card">
+        <div class="svc-card-head">
+          <span class="svc-index">90</span>
+          <h3>Ready to execute</h3>
+        </div>
+        <div class="svc-card-body">
+          <p>By day 90. You receive a transformation playbook and phased roadmap with priorities, ownership, resource requirements, success measures and governance. Where feasible, we support early implementation to test the recommendations.</p>
+        </div>
+      </article>
+    </div>
+    <p class="note"><strong>Measuring success.</strong> We set baseline metrics, define target outcomes and identify leading indicators. Measures may include margin, conversion, capacity, cycle time, quality or workforce readiness. Results depend on implementation, readiness, resources and client commitment.</p>
+    <p class="note" style="margin-top:20px"><strong>Scope.</strong> The lab leads diagnosis, prioritization, operating model and work redesign, and execution guidance. We may also provide or coordinate other services through specialist advisors and qualified partners. Technology implementation, legal advice, recruiting and technical training are scoped separately.</p>
+  </section>
+
+  <!-- ===== HOW WE'RE DIFFERENT ===== -->
+  <section class="section--principles reveal" aria-label="How we're different">
+    <div class="principles-grid">
+      <div class="principles-intro">
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />How We're Different</span>
+        <h2 class="h-sec" style="font-size:clamp(34px,4vw,52px);line-height:1.06;letter-spacing:-0.02em;margin:0 0 20px">Principles we work <em class="em-italic">by</em>.</h2>
+        <p style="font-size:17px;line-height:1.6;color:var(--ink-soft);max-width:38ch">Not a methodology we impose, but the beliefs behind every engagement.</p>
+      </div>
+      <div>
+        <div class="principle-row">
+          <span class="principle-index">01</span>
+          <div>
+            <h3>We start with a business challenge.</h3>
+            <p>We look across functions to find root causes, then put our effort where it pays off most.</p>
+          </div>
+        </div>
+        <div class="principle-row">
+          <span class="principle-index">02</span>
+          <div>
+            <h3>We bring enterprise discipline, sized to you.</h3>
+            <p>Practical transformation experience, tailored to your size, maturity and resources, without unnecessary complexity.</p>
+          </div>
+        </div>
+        <div class="principle-row">
+          <span class="principle-index">03</span>
+          <div>
+            <h3>We're deliberate about technology and AI.</h3>
+            <p>For each task we weigh whether to automate it, introduce a new AI-enabled capability, augment human expertise or keep human judgment. The decision rests on business value, return on investment and readiness, not adoption for its own sake.</p>
+          </div>
+        </div>
+        <div class="principle-row">
+          <span class="principle-index">04</span>
+          <div>
+            <h3>We redesign work with people, not just for them.</h3>
+            <p>Strategy, HR and technology firms each tend to see one piece of the problem. We connect strategy, people, process and technology around the specific problem you have.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LAB LEADER ===== -->
+  <section class="section reveal" aria-label="Lab Leader">
+    <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Lab leader</span>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;margin:0 0 48px">Meet your <em class="em-italic">lab leader</em>.</h2>
+    <div class="team-grid">
+      <div class="leader-photo-lg">
+        <img src="assets/jaya-pillai.jpg" alt="Jaya Pillai" width="800" height="1000" />
+      </div>
+      <div class="leader-col">
+        <h3 class="leader-name">Jaya Pillai</h3>
+        <div class="leader-role">Lab Leader &middot; Growth &amp; Transformation</div>
+        <p class="leader-bio">Jaya has 22 years of experience in technology and business leadership, including 14 at Amazon. She has built and scaled products, teams and organizations at different stages of growth, from leading strategy for a $500M+ business serving more than 25 million customers at Amazon to building the operating model for an AI product portfolio supporting over $40M in revenue at Blaize, an AI startup.</p>
+        <p class="leader-bio">The most interesting roles in her career have shared one thing: no obvious solution and no playbook. She has built new products and programs, brought structure to complex portfolios and helped organizations scale. Her practical transformation experience includes aligning roles and capabilities to a multiyear roadmap at Amazon Kindle and leading workforce reskilling across an organization of more than 1,200 people. Her work centers on making sense of complexity, creating clarity and connecting strategy to execution.</p>
+        <div class="leader-stats">
+          <div class="leader-stat"><div class="leader-stat-value">22</div><div class="leader-stat-label">years in technology and business leadership</div></div>
+          <div class="leader-stat"><div class="leader-stat-value">14 yrs</div><div class="leader-stat-label">at Amazon</div></div>
+          <div class="leader-stat"><div class="leader-stat-value">1,200+</div><div class="leader-stat-label">person organization led through workforce reskilling</div></div>
+        </div>
+        <a class="pill pill-outline leader-cta" data-book>Connect with Jaya
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="band reveal" aria-label="Let's start with a conversation">
+    <div class="inner" style="position:relative;z-index:2">
+      <h2>Let's start with a conversation.</h2>
+      <p>Every engagement begins with a call: no agenda, no pitch. Just a chance to understand where your organization is and whether Optimistic Labs | Growth &amp; Transformation is the right fit.</p>
+      <div class="cta-row" style="justify-content:center"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-site-footer></footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
