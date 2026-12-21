@@ -236,7 +236,6 @@
                 '<span class="pp-num" aria-hidden="true">'+String(i+1).padStart(2,'0')+'</span>'+
                 '<span>\u201c'+escHtml(p.quote)+'\u201d</span></button>';
             }).join('')+
-            (cfg.quiz && cfg.quiz.href ? '<div class="pp-quiz"><p>'+escHtml(cfg.quiz.text||'')+'</p><a class="pill pill-outline" href="'+escHtml(cfg.quiz.href)+'">'+escHtml(cfg.quiz.label||'')+'</a></div>' : '')+
           '</div>'+
           '<div class="pp-panel" aria-live="polite"></div>'+
         '</div>';
