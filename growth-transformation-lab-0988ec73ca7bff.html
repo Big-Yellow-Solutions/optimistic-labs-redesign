@@ -25,6 +25,16 @@
 @media (max-width:1000px){.help-grid{grid-template-columns:repeat(2,1fr);gap:16px 32px}}
 @media (max-width:560px){.help-grid{grid-template-columns:1fr}}
 .lab-name{color:var(--violet-deep);font-weight:700}
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tier-card{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:32px;display:flex;flex-direction:column}
+.tier-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.tier-index{font-family:var(--serif);font-style:italic;font-weight:500;font-size:40px;line-height:1;color:var(--violet)}
+.tier-pill{font-size:14px;font-weight:600;line-height:1;padding:11px 16px;border-radius:999px;background:var(--violet-pale);color:var(--violet-deep);white-space:nowrap}
+.tier-card h3{font-size:clamp(22px,2vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0 0 14px}
+.tier-desc{font-size:17px;line-height:1.6;color:var(--ink-soft);margin:0 0 28px;flex:1}
+.tier-fit{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0;padding-top:22px;border-top:1px solid var(--hair)}
+.tier-fit strong{color:var(--ink);font-weight:700}
+@media (max-width:1000px){.tier-grid{grid-template-columns:1fr}}
 .note{max-width:64ch;margin:40px 0 0;font-size:16px;line-height:1.65;color:var(--ink-soft)}
 .note strong{color:var(--ink);font-weight:600}
 .team-under{max-width:1080px;margin:56px 0 0}
@@ -206,37 +216,30 @@
   <!-- ===== WHAT WE OFFER ===== -->
   <section class="section reveal" aria-label="What we offer">
     <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we offer</span>
-    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Three ways to <em class="em-italic">start</em>.</h2>
-    <p class="lead" style="max-width:64ch;margin:-24px 0 40px">Clients can enter at any tier according to their needs and readiness. Typical individual engagement durations are shown; sponsored cohort timelines may vary.</p>
-    <div class="svc">
-      <article class="svc-card">
-        <div class="svc-card-head">
-          <span class="svc-index">01</span>
-          <h3>Diagnostic</h3>
-        </div>
-        <div class="svc-card-body">
-          <p>We identify and assess the constraints limiting your performance: strategic priorities, operating models, workflows, workforce capabilities, skills gaps and technology readiness. We assess current performance, quantify opportunities where possible, and rank recommendations by business value and organizational readiness. Typically 4&ndash;6 weeks.</p>
-        </div>
+    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;margin:0 0 24px">Three ways in. <em class="em-italic">Start</em> at any one.</h2>
+    <p class="lead" style="max-width:64ch;margin:0 0 40px">Each tier builds on the one before it, but you don't have to begin at the start. We'll recommend an entry point based on where you are.</p>
+    <div class="tier-grid">
+      <article class="tier-card">
+        <div class="tier-top"><span class="tier-index">01</span><span class="tier-pill">4&ndash;6 weeks</span></div>
+        <h3>Diagnostic</h3>
+        <p class="tier-desc">Find the real constraints and decide which opportunities to go after first.</p>
+        <p class="tier-fit"><strong>Good fit if</strong> you know something&rsquo;s stuck but not exactly what.</p>
       </article>
-      <article class="svc-card">
-        <div class="svc-card-head">
-          <span class="svc-index">02</span>
-          <h3>Transformation engagement</h3>
-        </div>
-        <div class="svc-card-body">
-          <p>We turn diagnostic findings into leadership-aligned priorities and an actionable Transformation Playbook. Depending on the challenge, that can include operating model redesign, workflow optimization, roles and responsibilities, upskilling and reskilling pathways, and technology adoption strategy. The playbook includes a phased roadmap, clear ownership, resource needs, success measures and governance. Typically 3&ndash;6 months.</p>
-        </div>
+      <article class="tier-card">
+        <div class="tier-top"><span class="tier-index">02</span><span class="tier-pill">3&ndash;6 months</span></div>
+        <h3>Transformation engagement</h3>
+        <p class="tier-desc">Get aligned, design the solutions together, and get ready to execute.</p>
+        <p class="tier-fit"><strong>Good fit if</strong> you know the priority and need a plan your team will actually adopt.</p>
       </article>
-      <article class="svc-card">
-        <div class="svc-card-head">
-          <span class="svc-index">03</span>
-          <h3>Fractional transformation leadership</h3>
-        </div>
-        <div class="svc-card-body">
-          <p>Ongoing leadership to guide implementation, align teams across functions, resolve dependencies, support workforce transitions, track progress and correct course. Workshops, knowledge capture sprints, workforce readiness assessments and AI pilot design and review are also available on their own or alongside an engagement. Typically 6&ndash;12 months, on retainer.</p>
-        </div>
+      <article class="tier-card">
+        <div class="tier-top"><span class="tier-index">03</span><span class="tier-pill">6&ndash;12 months &middot; retainer</span></div>
+        <h3>Fractional leadership</h3>
+        <p class="tier-desc">Senior leadership that guides implementation, tracks progress and makes the change last.</p>
+        <p class="tier-fit"><strong>Good fit if</strong> the plan exists and you need someone to see it through.</p>
       </article>
     </div>
+    <p class="note" style="margin-top:28px">Typical durations for a single organization. Sponsored cohort timelines may vary.</p>
+    <p class="note" style="margin-top:20px"><strong>Add-ons.</strong> Workshops, knowledge capture sprints, workforce readiness assessments and AI pilot design and review are available on their own or alongside any tier.</p>
     <p class="note"><strong>Measuring success.</strong> In every engagement we set baseline metrics, define target business outcomes and identify leading indicators. Measures may include margin, conversion, capacity, cycle time, quality or workforce readiness, and the Transformation Playbook sets out how progress is tracked during implementation. Business outcomes depend on implementation, organizational readiness, resource availability and client commitment.</p>
     <p class="note" style="margin-top:20px"><strong>Scope.</strong> The lab leads diagnosis, prioritization, operating model and work redesign, and execution guidance. Depending on the engagement, we may also provide or coordinate additional services, drawing on specialist advisors and qualified partners. Technology implementation, legal advice, recruiting and technical training are scoped separately.</p>
   </section>
