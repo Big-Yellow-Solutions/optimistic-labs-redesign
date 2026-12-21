@@ -42,6 +42,11 @@
         return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
       });
     }
+    /* escape, then mark any "Optimistic Labs | <lab>" name as bold purple (body copy only) */
+    function escLab(s){
+      return escHtml(s).replace(/Optimistic Labs \| (Faith|Democracy|Impact|Israel|Growth|Data &amp; AI)/g,
+        '<strong class="lab-name">$&</strong>');
+    }
 
     /* ---- shared footer: single template, every page just has <footer data-site-footer> ---- */
     document.querySelectorAll('[data-site-footer]').forEach(function(root){
@@ -114,7 +119,7 @@
           '<div class="mosaic-card-body">'+
             '<span class="roster-name">'+escHtml(p.name)+'</span>'+
             '<span class="roster-role">'+escHtml(p.role)+'</span>'+
-            '<p class="roster-bio">'+escHtml(p.bio)+'</p>'+
+            '<p class="roster-bio">'+escLab(p.bio)+'</p>'+
           '</div>'+
         '</div>';
       }
@@ -142,7 +147,7 @@
             '<div class="leader-photo-lg"><img src="'+escHtml(L.photo)+'" alt="'+escHtml(L.name)+'" /></div>'+
             '<h3 class="leader-name">'+escHtml(L.name)+'</h3>'+
             '<div class="leader-role">'+escHtml(L.role)+'</div>'+
-            '<p class="leader-bio">'+escHtml(L.bio)+'</p>'+
+            '<p class="leader-bio">'+escLab(L.bio)+'</p>'+
             '<div class="leader-stats">'+statsHtml+'</div>'+
             '<a class="pill pill-outline leader-cta" data-book>'+escHtml(L.ctaText||'Connect With Us')+
               '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '+
@@ -150,7 +155,7 @@
             '</a>'+
           '</div>'+
           '<div class="roster-col">'+
-            '<p class="roster-lead">'+escHtml(cfg.rosterLead||'')+'</p>'+
+            '<p class="roster-lead">'+escLab(cfg.rosterLead||'')+'</p>'+
             '<div class="mosaic-grid">'+
               '<div class="mosaic-col">'+col0Html+'</div>'+
               '<div class="mosaic-col">'+col1Html+'</div>'+
