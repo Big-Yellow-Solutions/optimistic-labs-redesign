@@ -15,6 +15,7 @@
     applicationFormUrl: '/lab-leader-application',
     formEndpoint: 'https://fwzz6n3qfiudxyvdkex5c2ypsa0weaen.lambda-url.us-east-1.on.aws/', // AWS Lambda + SES (stack ol-site-forms, OL account). Emails submissions to hello@optimisticlabs.com.
     contactEmail: 'hello@optimisticlabs.com',
+    jayaCalendarUrl: 'https://example.com/PLACEHOLDER-replace-with-jaya-calendar-link', // PLACEHOLDER: swap for Jaya's scheduling link (used by the Growth tier quiz "Talk Through Your Results" button)
     linkedInUrl:  'https://www.linkedin.com/company/optimistic-labs/',
     instagramUrl: 'https://www.instagram.com/optimisticlabs'
   };

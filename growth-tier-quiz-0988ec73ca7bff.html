@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Find your starting point · Optimistic Labs | Growth</title>
+<meta name="description" content="Five quick questions to find the right place to start with Optimistic Labs | Growth: a Diagnostic, a Transformation engagement or fractional leadership." />
+<!-- Unlisted preview: not linked anywhere, not in any sitemap or robots.txt, and kept out of search results. No canonical or social tags on purpose, so the URL is not repeated anywhere. Remove the robots/referrer tags below only when the page is ready to launch. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="referrer" content="no-referrer" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/brand.css" />
+<style>
+.quiz-head{display:flex;flex-direction:column;align-items:center;text-align:center}
+.quiz-head .eyebrow{margin-bottom:22px}
+.quiz-wrap{padding-bottom:104px}
+.quiz-card{margin-top:40px;background:var(--card);border:1px solid var(--hair);border-radius:26px;padding:clamp(24px,4vw,44px)}
+.quiz-step.is-in{animation:ppIn .45s var(--ease-signal)}
+.quiz-meta{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:44px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--violet-deep)}
+.quiz-back{min-height:44px;padding:0 6px;border:0;background:transparent;color:var(--violet-deep);font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.quiz-back--plain{font-size:15.5px;letter-spacing:0;text-transform:none;padding:0 14px}
+.quiz-back:hover{color:var(--ink)}
+.quiz-back:focus-visible,.quiz-opt:focus-visible{outline:2px solid var(--violet-deep);outline-offset:2px}
+.quiz-bar{height:6px;border-radius:999px;background:var(--violet-pale);overflow:hidden}
+.quiz-bar span{display:block;height:100%;width:0;background:var(--violet-deep);border-radius:999px;transition:width .35s var(--ease-signal)}
+.quiz-q{font-size:clamp(22px,2.4vw,28px);line-height:1.25;letter-spacing:-.01em;margin:22px 0 22px;outline:none}
+.quiz-opts{display:flex;flex-direction:column;gap:10px}
+.quiz-opt{min-height:64px;width:100%;text-align:left;display:flex;align-items:center;gap:14px;padding:14px 20px;border-radius:16px;border:1px solid var(--hair);background:var(--card);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45;cursor:pointer;transition:border-color .2s var(--ease-soft),background .2s var(--ease-soft)}
+.quiz-opt:hover{border-color:var(--violet);background:#FBFAFF}
+.quiz-opt[aria-pressed="true"]{border-color:var(--violet-deep);background:var(--violet-pale)}
+.quiz-dot{flex:none;width:22px;height:22px;border-radius:999px;border:1.5px solid var(--violet-light);display:flex;align-items:center;justify-content:center}
+.quiz-dot::after{content:"";width:10px;height:10px;border-radius:999px;background:transparent}
+.quiz-opt[aria-pressed="true"] .quiz-dot::after{background:var(--violet-deep)}
+.quiz-opt-text{flex:1 1 auto;display:flex;flex-direction:column}
+.quiz-opt-text strong{font-weight:600}
+.quiz-opt-text span{font-size:15px;color:var(--ink-soft)}
+.quiz-kicker{margin:0;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--violet-deep)}
+.quiz-sub{margin:0 0 24px;color:var(--ink-soft);max-width:56ch}
+.quiz-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+@media (max-width:560px){.quiz-fields{grid-template-columns:1fr}}
+.quiz-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:24px}
+.quiz-actions--top{padding-top:22px;border-top:1px solid var(--hair)}
+.quiz-result-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin:18px 0 14px}
+.quiz-result-num{font-family:var(--serif);font-style:italic;font-weight:500;font-size:56px;line-height:1;color:var(--violet)}
+.quiz-result-name{margin:0;font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.015em;outline:none}
+.quiz-result-why{margin:0 0 22px;font-size:20px;line-height:1.5;color:var(--ink-soft)}
+.quiz-gets{background:var(--paper);border-radius:20px;padding:22px 26px;display:flex;flex-direction:column;gap:10px;margin-bottom:18px}
+.quiz-also{margin:0 0 6px;font-size:15.5px;color:var(--ink-soft)}
+.quiz-also strong{color:var(--ink)}
+.quiz-card .check-field{margin-top:6px}
+.quiz-fine{margin:16px 0 0;font-size:14px;line-height:1.5;color:var(--ink-soft)}
+.quiz-card .form-error{margin-top:20px}
+@media (prefers-reduced-motion:reduce){.quiz-step.is-in{animation:none}.quiz-opt,.quiz-bar span{transition:none}}
+.tier-pill{font-size:14px;font-weight:600;line-height:1;padding:11px 16px;border-radius:999px;background:var(--violet-pale);color:var(--violet-deep);white-space:nowrap}
+</style>
+<script src="assets/consent.js"></script>
+</head>
+<!-- ===== NAV (same as every other page; deliberately no link to this page) ===== -->
+<header class="nav">
+  <a class="nav-logo" href="/" aria-label="Optimistic Labs home"><img src="assets/ol-logo-white.svg" alt="Optimistic Labs" /></a>
+  <nav class="nav-links" aria-label="Primary">
+    <div class="nav-dd" data-dd>
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true" aria-expanded="false">Our Labs
+        <svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dd-panel" aria-label="Our Labs">
+        <div class="nav-dd-grid">
+          <a class="nav-dd-feature" href="/become-a-lab-leader">
+            <img src="assets/ol-mark-white.svg" alt="" />
+            <span class="nav-dd-feature-title">Become a Lab Leader</span>
+            <span class="nav-dd-feature-desc">You bring the expertise, the vision, and the relationships. We bring everything else.</span>
+          </a>
+          <ul class="nav-dd-list">
+            <li><a href="/faith"><span class="nav-dd-item-title">Optimistic Labs | Faith</span><span class="nav-dd-item-desc">Helping faith-based organizations close the gap between their values and their work.</span></a></li>
+            <li><a href="/democracy"><span class="nav-dd-item-title">Optimistic Labs | Democracy</span><span class="nav-dd-item-desc">A strategy studio and activation engine for institutions restoring civic trust.</span></a></li>
+            <li><a href="/impact"><span class="nav-dd-item-title">Optimistic Labs | Impact</span><span class="nav-dd-item-desc">Advisory and activation across the full philanthropic ecosystem.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="nav-dd" data-dd>
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true" aria-expanded="false">Who We Serve
+        <svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dd-panel nav-dd-panel--list" aria-label="Who We Serve">
+        <div class="nav-dd-grid nav-dd-grid--single">
+          <ul class="nav-dd-list">
+            <li><a href="/faith"><span class="nav-dd-item-title">For Faith-based Organizations</span><span class="nav-dd-item-desc">Helping faith-based organizations close the gap between their values and their work.</span></a></li>
+            <li><a href="/democracy"><span class="nav-dd-item-title">For Policymakers</span><span class="nav-dd-item-desc">A strategy studio and activation engine for institutions restoring civic trust.</span></a></li>
+            <li><a href="/impact"><span class="nav-dd-item-title">For Philanthropy &amp; Nonprofits</span><span class="nav-dd-item-desc">Advisory and activation across the full philanthropic ecosystem.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <a href="/about">About</a>
+    <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="sheet" id="sheet" aria-hidden="true">
+  <button class="sheet-x" id="sheetX" aria-label="Close menu">×</button>
+  <div class="sheet-dd" data-sheet-dd>
+    <button class="sheet-dd-trigger" type="button" aria-expanded="false">Our Labs
+      <svg class="sheet-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-dd-panel">
+      <a href="/become-a-lab-leader">Become a Lab Leader</a>
+      <a href="/faith">Optimistic Labs | Faith</a>
+      <a href="/democracy">Optimistic Labs | Democracy</a>
+      <a href="/impact">Optimistic Labs | Impact</a>
+    </div>
+  </div>
+  <div class="sheet-dd" data-sheet-dd>
+    <button class="sheet-dd-trigger" type="button" aria-expanded="false">Who We Serve
+      <svg class="sheet-dd-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-dd-panel">
+      <a href="/faith">For Faith-based Organizations</a>
+      <a href="/democracy">For Policymakers</a>
+      <a href="/impact">For Philanthropy &amp; Nonprofits</a>
+    </div>
+  </div>
+  <a href="/about">About</a>
+  <a class="pill pill-primary navcta" data-book>Connect With Us</a>
+</nav>
+
+<main>
+  <section class="section section--mid quiz-wrap" aria-labelledby="quiz-h">
+    <div class="quiz-head">
+      <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Find your starting point</span>
+      <h1 id="quiz-h" class="h-sec" style="font-size:clamp(32px,4.6vw,52px);line-height:1.07;letter-spacing:-0.015em;margin:0 0 14px">Which tier is <em class="em-italic">right</em> for you?</h1>
+      <p class="lead" style="max-width:52ch">Five quick questions, about a minute. You'll get a recommended place to start, not a commitment.</p>
+    </div>
+
+    <div class="quiz-card" id="quizCard" aria-live="polite">
+
+      <!-- QUESTION -->
+      <div class="quiz-step" id="stepQ">
+        <div class="quiz-meta">
+          <span id="qCount">Question 1 of 5</span>
+          <button class="quiz-back" id="qBack" type="button" hidden>&larr; Back</button>
+        </div>
+        <div class="quiz-bar" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1"><span id="qBar"></span></div>
+        <h2 class="quiz-q" id="qText" tabindex="-1"></h2>
+        <div class="quiz-opts" id="qOpts" role="group" aria-labelledby="qText"></div>
+      </div>
+
+      <!-- EMAIL CAPTURE -->
+      <div class="quiz-step" id="stepEmail" hidden>
+        <p class="quiz-kicker">Almost there</p>
+        <h2 class="quiz-q" id="eText" tabindex="-1">Where should we send your results?</h2>
+        <p class="quiz-sub">Enter your email to see your recommended starting point. We'll also share your answers with Jaya, so a conversation can start where the quiz leaves off.</p>
+        <form id="quizForm" novalidate>
+          <div class="quiz-fields">
+            <div class="field"><label for="qz-name">First name</label><input id="qz-name" type="text" name="firstName" autocomplete="given-name" /></div>
+            <div class="field"><label for="qz-email">Email</label><input id="qz-email" type="email" name="email" autocomplete="email" /></div>
+          </div>
+          <div class="field hp-field" aria-hidden="true"><label for="qz-hp">Leave this field blank</label><input id="qz-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+          <label class="check-field" for="qz-subscribe"><input id="qz-subscribe" type="checkbox" name="subscribe" checked /><span>Also send me occasional notes from Optimistic Labs. You can unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</span></label>
+          <div class="quiz-actions">
+            <button type="submit" class="pill pill-primary">See My Results</button>
+            <button class="quiz-back" id="eBack" type="button">&larr; Back</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- RESULT -->
+      <div class="quiz-step" id="stepResult" hidden>
+        <p class="quiz-kicker">Your recommended starting point</p>
+        <div class="quiz-result-head">
+          <span class="quiz-result-num" id="rNum"></span>
+          <h2 class="quiz-result-name" id="rName" tabindex="-1"></h2>
+          <span class="tier-pill" id="rLength"></span>
+        </div>
+        <p class="quiz-result-why" id="rWhy"></p>
+        <div class="quiz-gets">
+          <p class="quiz-kicker">What you'd get</p>
+          <ul class="pp-outcomes" id="rGets"></ul>
+        </div>
+        <p class="quiz-also"><strong>Also worth a look:</strong> <span id="rAlso"></span></p>
+        <div class="quiz-actions quiz-actions--top">
+          <a class="pill pill-primary" id="rTalk" target="_blank" rel="noopener">Talk Through Your Results</a>
+          <button class="quiz-back quiz-back--plain" id="rRestart" type="button">Start over</button>
+        </div>
+        <p class="quiz-fine" id="rShared" hidden>We've shared your results with Jaya, so you won't need to repeat yourself.</p>
+        <p class="quiz-fine">Clients can enter at any tier. We'll confirm the right fit together based on your needs, maturity and readiness.</p>
+        <div class="form-error" id="quizError" role="alert">
+          <p>We couldn't send your results to Jaya automatically. Mind emailing them to us instead?</p>
+          <a class="pill pill-outline" id="quizErrorCta">Email Your Results</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-site-footer></footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  "use strict";
+  var CONFIG=window.OL_CONFIG||{};
+
+  /* ---- questions: score keys D (Diagnostic), T (Transformation), F (Fractional); C = funder, skips straight to the cohort result ---- */
+  var QUESTIONS=[
+    {key:'Who is investing',text:'Who is investing in the change?',opts:[
+      {label:'My own organization',hint:'We\u2019d fund the work ourselves.',score:{}},
+      {label:'Organizations we fund',hint:'We\u2019re an investor or foundation supporting a portfolio or grantees.',funder:true}]},
+    {key:'Clarity',text:'How well do you understand what\u2019s holding you back?',opts:[
+      {label:'We know something\u2019s wrong, not what\u2019s causing it',hint:'Stalled growth, slipping margins or stretched teams, but no clear root cause.',score:{D:2}},
+      {label:'We know the problem; we need a plan to fix it',hint:'The issue is clear. How to solve it, and who does what, is not.',score:{T:2}},
+      {label:'We have a plan; we need to deliver it',hint:'Priorities and a roadmap exist. Execution is where it stalls.',score:{F:2}}]},
+    {key:'Leadership alignment',text:'Is your leadership team aligned on priorities?',opts:[
+      {label:'Not yet',hint:'People have different views on what matters most.',score:{D:1}},
+      {label:'Mostly, but there\u2019s no roadmap',hint:'We agree on direction but not on owners, phases or resources.',score:{T:1}},
+      {label:'Yes, with a roadmap and owners',hint:'We know who is doing what and when.',score:{F:1}}]},
+    {key:'Baselines',text:'Do you track baselines for what you want to improve?',opts:[
+      {label:'No, or not reliably',hint:'We don\u2019t have a clear starting point for margin, capacity or similar.',score:{D:1}},
+      {label:'Some, but not tied to a plan',hint:'We have data, but no agreed success measures for the change.',score:{T:1}},
+      {label:'Yes, and we review them',hint:'We know where we are and what good looks like.',score:{F:1}}]},
+    {key:'What would help most',text:'What would help most right now?',opts:[
+      {label:'An outside view to find the root cause',hint:'Someone to look across functions and tell us what to tackle first.',score:{D:2}},
+      {label:'Help designing the change with our team',hint:'New workflows, roles, skills or AI use that people will actually adopt.',score:{T:2}},
+      {label:'A senior leader to drive implementation',hint:'Ongoing leadership to align teams, track progress and course-correct.',score:{F:2}}]}
+  ];
+  var RESULTS={
+    D:{num:'01',name:'Diagnostic',length:'4\u20136 weeks',
+      why:'You\u2019re feeling the symptoms but the root cause isn\u2019t clear yet. Start by finding what\u2019s really in the way before you invest in fixing it.',
+      gets:['An assessment of strategy, operating model, workflows, skills and technology readiness','Opportunities quantified where possible','Recommendations ranked by business value and readiness'],
+      also:'If key people are leaving, a standalone knowledge capture sprint can run alongside it.'},
+    T:{num:'02',name:'Transformation engagement',length:'3\u20136 months',
+      why:'You know the problem. What\u2019s missing is an aligned, practical plan your team will adopt. We\u2019ll design it with you.',
+      gets:['Leadership-aligned priorities','A Transformation Playbook: operating model, workflows, roles, skills and AI adoption','A phased roadmap with owners, success measures and governance'],
+      also:'If the root cause is still debated, a Diagnostic first will make this work faster.'},
+    F:{num:'03',name:'Fractional leadership',length:'6\u201312 months \u00b7 retainer',
+      why:'The plan is there. What you need is senior leadership to carry it through while your team runs the day-to-day.',
+      gets:['Ongoing leadership of implementation and cross-functional alignment','Support for workforce transitions and dependencies','Progress tracked against baselines, with course correction'],
+      also:'Workshops, workforce readiness assessments or AI pilot design and review can be added at any point.'},
+    C:{num:'\u2726',name:'Sponsored cohort',length:'Scoped with you',
+      why:'As a funder, you can support several organizations at once. Cohorts share sessions and tools, which keeps the cost per organization lower.',
+      gets:['A cohort designed with your team: goals, participants and what you want to learn','A Diagnostic for each organization, plus shared peer sessions','A readout on common gaps and where to invest next'],
+      also:'Cohorts can continue into a Transformation program or shared fractional leadership.'}
+  };
+
+  var answers=[], step=0, result=null;
+  var $=function(id){ return document.getElementById(id); };
+  var steps={q:$('stepQ'),email:$('stepEmail'),result:$('stepResult')};
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function show(name,focusId){
+    Object.keys(steps).forEach(function(k){ steps[k].hidden=(k!==name); steps[k].classList.remove('is-in'); });
+    var s=steps[name];
+    if(!reduce){ void s.offsetWidth; s.classList.add('is-in'); }
+    var f=$(focusId); if(f) f.focus({preventScroll:true});
+    var top=$('quizCard').getBoundingClientRect().top+window.pageYOffset-120;
+    window.scrollTo({top:Math.max(0,top),behavior:reduce?'auto':'smooth'});
+  }
+
+  function renderQ(){
+    var q=QUESTIONS[step], n=QUESTIONS.length;
+    $('qCount').textContent='Question '+(step+1)+' of '+n;
+    $('qBar').style.width=Math.round(((step+1)/n)*100)+'%';
+    var bar=document.querySelector('.quiz-bar'); bar.setAttribute('aria-valuenow',step+1);
+    $('qBack').hidden=(step===0);
+    $('qText').textContent=q.text;
+    var box=$('qOpts'); box.innerHTML='';
+    q.opts.forEach(function(o,i){
+      var b=document.createElement('button');
+      b.type='button'; b.className='quiz-opt'; b.setAttribute('aria-pressed',answers[step]===i?'true':'false');
+      b.innerHTML='<span class="quiz-dot" aria-hidden="true"></span><span class="quiz-opt-text"><strong></strong><span></span></span>';
+      b.querySelector('strong').textContent=o.label;
+      b.querySelector('.quiz-opt-text span').textContent=o.hint;
+      b.addEventListener('click',function(){
+        answers=answers.slice(0,step); answers[step]=i;
+        Array.prototype.forEach.call(box.children,function(c){ c.setAttribute('aria-pressed','false'); });
+        b.setAttribute('aria-pressed','true');
+        setTimeout(function(){
+          if(o.funder||step>=n-1){ show('email','qz-name'); }
+          else { step++; renderQ(); show('q','qText'); }
+        },reduce?0:260);
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function computeResult(){
+    if(answers[0]===1) return RESULTS.C;
+    var s={D:0,T:0,F:0};
+    answers.forEach(function(a,i){
+      var sc=(QUESTIONS[i].opts[a]||{}).score||{};
+      Object.keys(sc).forEach(function(k){ if(s[k]!==undefined) s[k]+=sc[k]; });
+    });
+    var best='D'; ['D','T','F'].forEach(function(k){ if(s[k]>s[best]) best=k; });
+    return RESULTS[best];
+  }
+
+  $('qBack').addEventListener('click',function(){ if(step>0){ step--; renderQ(); show('q','qText'); } });
+  $('eBack').addEventListener('click',function(){ step=Math.min(step,QUESTIONS.length-1); renderQ(); show('q','qText'); });
+  $('rRestart').addEventListener('click',function(){ answers=[]; step=0; result=null; $('quizForm').reset(); $('rShared').hidden=true; $('quizError').classList.remove('show'); renderQ(); show('q','qText'); });
+
+  /* ---- email capture: results gated on a valid email; the lead is sent to Jaya's inbox and (if the box is ticked) to Kit ---- */
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  function setErr(input,msg){
+    input.setAttribute('aria-invalid','true');
+    var err=input.parentNode.querySelector('.field-err');
+    if(!err){ err=document.createElement('span'); err.className='field-err'; err.setAttribute('role','alert'); input.parentNode.appendChild(err); }
+    err.textContent=msg;
+  }
+  function clearErr(input){ input.removeAttribute('aria-invalid'); var e=input.parentNode.querySelector('.field-err'); if(e) e.textContent=''; }
+
+  function deliver(first,email,subscribe){
+    var payload={
+      _subject:'Growth tier quiz: '+first+' \u2192 '+result.name,
+      Name:first, Email:email,
+      'Recommended starting point':result.name+' ('+result.length+')',
+      Source:'Growth tier quiz',
+      MailingList:subscribe?'Yes (opted in)':'No',
+      _interest:'growth', _subscribe:subscribe?'yes':'no',
+      _gotcha:$('qz-hp').value
+    };
+    QUESTIONS.forEach(function(q,i){
+      var a=answers[i]; if(a===undefined) return;
+      payload['Q'+(i+1)+' ('+q.key+')']=q.text+' '+q.opts[a].label;
+    });
+    function fail(){
+      var lines=[]; Object.keys(payload).forEach(function(k){ if(k.charAt(0)!=='_') lines.push(k+': '+payload[k]); });
+      $('quizErrorCta').setAttribute('href','mailto:'+(CONFIG.contactEmail||'hello@optimisticlabs.com')+'?subject='+encodeURIComponent('Growth tier quiz result: '+first)+'&body='+encodeURIComponent(lines.join('\n')));
+      $('quizError').classList.add('show');
+    }
+    if(!CONFIG.formEndpoint){ fail(); return; }
+    fetch(CONFIG.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)})
+      .then(function(res){ if(res.ok){ $('rShared').hidden=false; } else { fail(); } })
+      .catch(fail);
+  }
+
+  $('quizForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=$('qz-name'), email=$('qz-email'), ok=true;
+    clearErr(name); clearErr(email);
+    if(!name.value.trim()){ setErr(name,'Please add your first name.'); ok=false; }
+    if(!EMAIL_RE.test(email.value.trim())){ setErr(email,'Please enter a valid email.'); ok=false; }
+    if(!ok){ (name.getAttribute('aria-invalid')?name:email).focus(); return; }
+    result=computeResult();
+    $('rNum').textContent=result.num;
+    $('rName').textContent=result.name;
+    $('rLength').textContent=result.length;
+    $('rWhy').textContent=result.why;
+    $('rAlso').textContent=result.also;
+    var bullet='<svg width="18" height="18" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B0A6FA" stroke-width="1.5"></circle><circle cx="11" cy="11" r="4.5" fill="#3D2FD4"></circle></svg>';
+    var gets=$('rGets'); gets.innerHTML='';
+    result.gets.forEach(function(g){ var li=document.createElement('li'); li.innerHTML=bullet+'<span></span>'; li.querySelector('span').textContent=g; gets.appendChild(li); });
+    $('rTalk').setAttribute('href',CONFIG.jayaCalendarUrl||'/#contact');
+    $('rShared').hidden=true; $('quizError').classList.remove('show');
+    deliver(name.value.trim(),email.value.trim(),$('qz-subscribe').checked);
+    show('result','rName');
+  });
+
+  renderQ();
+  $('quizCard').classList.add('ready');
+})();
+</script>
+
+</body>
+</html>

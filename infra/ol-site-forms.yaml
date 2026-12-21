@@ -41,12 +41,20 @@ Parameters:
     Description: >
       Kit (kit.com) v4 API key. Leave empty to disable the Kit sync; form
       emails keep working either way.
+  InterestRecipients:
+    Type: String
+    Default: '{}'
+    Description: >
+      JSON map of interest key to an extra recipient address, for example
+      {"growth":"jaya@example.com"}. A submission with that _interest is emailed
+      to ToAddress and to the extra recipient (reply-to stays the visitor). While
+      SES is in sandbox mode the extra recipient must be a verified identity.
   KitTagIds:
     Type: String
     Default: '{}'
     Description: >
       JSON map of interest key to Kit tag id, for example
-      {"general":111,"faith":222,"democracy":333,"impact":444,"israel":555,"alumni":666,"lab-leader":777}.
+      {"general":111,"faith":222,"democracy":333,"impact":444,"israel":555,"alumni":666,"lab-leader":777,"growth":888}.
       Tags must already exist in Kit. Unknown interests fall back to "general".
 
 Conditions:
@@ -110,6 +118,7 @@ Resources:
           TO_ADDR: !Ref ToAddress
           KIT_API_KEY: !Ref KitApiKey
           KIT_TAG_IDS: !Ref KitTagIds
+          INTEREST_RECIPIENTS: !Ref InterestRecipients
       Code:
         ZipFile: |
           const {SESv2Client,SendEmailCommand}=require("@aws-sdk/client-sesv2");
@@ -143,10 +152,12 @@ Resources:
               const entries=Object.entries(b).filter(([k])=>k[0]!=="_").slice(0,80);
               if(!entries.length)return{statusCode:400,body:'{"ok":false}'};
               const lines=entries.map(([k,v])=>String(k).slice(0,200)+":\n"+String(v).slice(0,5000)).join("\n\n");
+              const toAddrs=[process.env.TO_ADDR];
+              try{const extra=JSON.parse(process.env.INTEREST_RECIPIENTS||"{}")[b._interest];if(typeof extra==="string"&&EMAIL_RE.test(extra.trim())&&extra.trim()!==process.env.TO_ADDR)toAddrs.push(extra.trim());}catch(_){}
               const replyTo=(typeof b.Email==="string"&&EMAIL_RE.test(b.Email.trim()))?[b.Email.trim()]:[];
               const [m,k]=await Promise.allSettled([ses.send(new SendEmailCommand({
                 FromEmailAddress:process.env.FROM_ADDR,
-                Destination:{ToAddresses:[process.env.TO_ADDR]},
+                Destination:{ToAddresses:toAddrs},
                 ReplyToAddresses:replyTo,
                 Content:{Simple:{
                   Subject:{Data:subject},
