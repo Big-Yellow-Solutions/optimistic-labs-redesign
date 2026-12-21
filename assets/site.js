@@ -234,13 +234,17 @@
           '</div>'+
         '</div>'+
         '<p class="svc-blurb" id="svc-blurb" aria-live="polite"></p>'+
-        '<div class="svc svc--4" id="svc-panel-cards" role="tabpanel"></div>';
+        '<div class="svc svc--4" id="svc-panel-cards" role="tabpanel"></div>'+
+        '<p class="svc-note" id="svc-note"></p>';
 
       var tabs = Array.prototype.slice.call(root.querySelectorAll('.svc-tab'));
       var blurb = root.querySelector('#svc-blurb');
       var cardsWrap = root.querySelector('#svc-panel-cards');
+      var noteEl = root.querySelector('#svc-note');
 
       function renderCards(i, animate){
+        noteEl.textContent = audiences[i].note || '';
+        noteEl.style.display = audiences[i].note ? '' : 'none';
         var items = audiences[i].offerings || [];
         cardsWrap.innerHTML = items.map(function(o,idx){
           return '<article class="svc-card svc-card--anim">'+
