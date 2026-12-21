@@ -288,6 +288,7 @@
           '</div>'+
         '</div>'+
         '<p class="svc-blurb" id="svc-blurb" aria-live="polite"></p>'+
+        '<p class="svc-note svc-note--top" id="svc-note-top"></p>'+
         '<div class="svc svc--4" id="svc-panel-cards" role="tabpanel"></div>'+
         '<p class="svc-note" id="svc-note"></p>';
 
@@ -295,11 +296,14 @@
       var blurb = root.querySelector('#svc-blurb');
       var cardsWrap = root.querySelector('#svc-panel-cards');
       var noteEl = root.querySelector('#svc-note');
+      var noteTopEl = root.querySelector('#svc-note-top');
 
       function blurbHtml(a){
         return (a.blurbLead?'<strong>'+escHtml(a.blurbLead)+'</strong> ':'')+escHtml(a.blurb||'');
       }
       function renderCards(i, animate){
+        noteTopEl.textContent = audiences[i].noteTop || '';
+        noteTopEl.style.display = audiences[i].noteTop ? '' : 'none';
         noteEl.textContent = audiences[i].note || '';
         noteEl.style.display = audiences[i].note ? '' : 'none';
         var items = audiences[i].offerings || [];
