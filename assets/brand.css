@@ -204,6 +204,8 @@ p{max-width:64ch}
 .pp-pick[aria-pressed="true"]{background:var(--violet-deep);border-color:var(--violet-deep);color:var(--white)}
 .pp-num{flex:none;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--violet)}
 .pp-pick[aria-pressed="true"] .pp-num{color:var(--violet-light)}
+.pp-quiz{margin-top:14px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.pp-quiz p{margin:0;font-size:17px;line-height:1.55;color:var(--ink-soft)}
 .pp-panel{flex:1.3 1 420px;min-width:0;background:var(--card);border:1px solid var(--hair);border-radius:26px;overflow:hidden}
 .pp-panel.is-in{animation:ppIn .45s var(--ease-signal)}
 @keyframes ppIn{from{opacity:.4;transform:translateY(8px)}}
