@@ -186,6 +186,39 @@ p{max-width:64ch}
 .svc-card--anim.is-shown{opacity:1;transform:translateY(0)}
 @media (max-width:560px){.svc-tabs{flex-direction:column}.svc-switch-panel{max-width:none}}
 
+/* ---------- problem picker (pick a challenge, read the answer) ---------- */
+.pp{display:flex;flex-wrap:wrap;gap:30px;align-items:flex-start;margin-top:44px}
+.pp-list{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.pp-pick{min-height:64px;width:100%;text-align:left;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;
+  border:1px solid var(--hair);background:var(--card);color:var(--ink);font-family:var(--sans);font-size:16px;font-weight:500;line-height:1.4;cursor:pointer;
+  transition:background .2s var(--ease-soft),border-color .2s var(--ease-soft),color .2s var(--ease-soft)}
+.pp-pick:hover{border-color:var(--violet)}
+.pp-pick:focus-visible{outline:2px solid var(--violet-deep);outline-offset:2px}
+.pp-pick[aria-pressed="true"]{background:var(--violet-deep);border-color:var(--violet-deep);color:var(--white)}
+.pp-num{flex:none;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--violet)}
+.pp-pick[aria-pressed="true"] .pp-num{color:var(--violet-light)}
+.pp-panel{flex:1.3 1 420px;min-width:0;background:var(--card);border:1px solid var(--hair);border-radius:26px;overflow:hidden}
+.pp-panel.is-in{animation:ppIn .45s var(--ease-signal)}
+@keyframes ppIn{from{opacity:.4;transform:translateY(8px)}}
+.pp-block{padding:30px;display:flex;flex-direction:column;gap:10px}
+.pp-block p{margin:0;font-size:17px;line-height:1.6;color:var(--ink-soft)}
+.pp-block--cause{border-bottom:1px solid var(--hair)}
+.pp-block--approach{background:var(--violet-pale);border-bottom:1px solid var(--hair)}
+.pp-block--approach p{color:var(--ink)}
+.pp-block p.pp-label{font-size:11px;font-weight:600;line-height:1.4;letter-spacing:.18em;text-transform:uppercase;color:var(--violet-deep)}
+.pp-block--cause p.pp-label{color:#a23b2a}
+.pp-outcomes{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.pp-outcomes li{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.6;color:var(--ink-soft)}
+.pp-outcomes svg{flex:none;margin-top:4px}
+.pp-foot{margin-top:10px;padding-top:22px;border-top:1px solid var(--hair);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.pp-foot p{font-size:15.5px}
+.pp-foot strong{color:var(--ink);font-weight:600}
+.pp-link{min-height:44px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15.5px;text-decoration:none;color:var(--violet-deep)}
+.pp-link:hover{color:var(--ink)}
+.pp-close{margin:44px 0 0;padding-top:30px;border-top:1px solid var(--hair);font-size:20px;line-height:1.5;max-width:860px}
+.pp-close strong{font-weight:600}
+@media (prefers-reduced-motion:reduce){.pp-panel.is-in{animation:none}.pp-pick{transition:none}}
+
 /* ---------- principles (sticky-intro + numbered rows) ----------
    Props, set as CSS custom properties on .principles-grid:
      --principles-sticky-pos : "sticky" | "static"  (default sticky)

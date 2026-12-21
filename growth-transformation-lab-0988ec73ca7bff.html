@@ -17,14 +17,7 @@
 .hero-light .inner2{align-items:stretch}
 .hero-light .people-photo{aspect-ratio:auto}
 @media (max-width:820px){.hero-light .people-photo{aspect-ratio:5/4}}
-.help-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px}
-.help-item{border-top:1px solid var(--hair);padding:28px 0 8px}
-.help-icon{width:44px;height:44px;display:block;color:var(--violet);margin-bottom:22px}
-.help-item h3{font-size:clamp(19px,1.7vw,22px);line-height:1.2;letter-spacing:-.01em;margin:0 0 12px}
-.help-item p{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0}
-@media (max-width:1000px){.help-grid{grid-template-columns:repeat(2,1fr);gap:16px 32px}}
-@media (max-width:560px){.help-grid{grid-template-columns:1fr}}
-.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:1000px){@media (max-width:560px){.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .tier-card{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:32px;display:flex;flex-direction:column}
 .tier-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
 .tier-index{font-family:var(--serif);font-style:italic;font-weight:500;font-size:40px;line-height:1;color:var(--violet)}
@@ -179,33 +172,88 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
   <!-- ===== WHAT WE HELP WITH ===== -->
   <section class="section reveal" aria-label="What we help with">
     <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we help with</span>
-    <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;max-width:18ch;margin:0 0 48px">Four problems we <em class="em-italic">solve</em>.</h2>
-    <div class="help-grid">
-      <div class="help-item">
-        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40h32"/><path d="M12 40V30M22 40V23M32 40V16"/><path d="M12 22l9-8 7 5 11-11"/><path d="M33 8h6v6"/></svg>
-        <h3>Unlock growth and scale.</h3>
-        <p>Find what is holding growth back and align strategic priorities with execution.</p>
-      </div>
-      <div class="help-item">
-        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 33a16 16 0 1 1 32 0"/><path d="M24 33l8-11"/><circle cx="24" cy="33" r="2" fill="currentColor" stroke="none"/><path d="M12 33h2.6M33.4 33H36M24 17.4V20M14.3 23.6l1.9 1.9M33.7 23.6l-1.9 1.9"/><path d="M8 40h32"/></svg>
-        <h3>Improve operational effectiveness.</h3>
-        <p>Address inefficiencies, capacity bottlenecks and gaps in your operating model.</p>
-      </div>
-      <div class="help-item">
-        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="24" r="3.5"/><path d="M13.5 24H20"/><path d="M20 24l8-9h6M20 24l8 9h6"/><rect x="34" y="11" width="6" height="8" rx="1"/><rect x="34" y="29" width="6" height="8" rx="1"/></svg>
-        <h3>Optimize how work gets done.</h3>
-        <p>Decide where automation, AI augmentation and human expertise deliver the most value.</p>
-      </div>
-      <div class="help-item">
-        <svg class="help-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="19" cy="15" r="5.5"/><path d="M8 38v-3a9 9 0 0 1 9-9h4"/><circle cx="35" cy="32" r="8"/><path d="M31.2 32.2l2.7 2.7 4.9-5.4"/></svg>
-        <h3>Build organizational readiness.</h3>
-        <p>Align workforce capabilities, roles and skills with what the business needs next.</p>
-      </div>
+    <h2 class="h-sec" style="font-size:clamp(32px,4.6vw,52px);line-height:1.07;letter-spacing:-0.015em;max-width:20ch;margin:0 0 14px">The way you work was built for where you <em class="em-italic">were</em>.</h2>
+    <p class="lead" style="max-width:64ch">As organizations evolve, the operating models, skills, processes and technology that got them here can start holding them back. Which of these sounds familiar?</p>
+    <div data-problem-picker>
+      <script type="application/json" data-problem-picker-config>
+      {
+        "tierHref": "#tiers",
+        "problems": [
+          {
+            "quote": "Growth has stalled, and we’re not sure why.",
+            "problem": "The constraint is rarely where it shows up. It can sit in strategy, the operating model, workflows, skills or technology, so teams end up treating symptoms.",
+            "approach": "We combine leadership and frontline insight with your business data to find the root causes, quantify the opportunities and rank them by business value and readiness.",
+            "outcomes": [
+              "A clear view of the constraints holding you back",
+              "Quantified, prioritized opportunities",
+              "Leadership aligned on where to focus first"
+            ],
+            "tier": "01 · Diagnostic"
+          },
+          {
+            "quote": "We’re growing, but margins and capacity are stretched thin.",
+            "problem": "An operating model built for a smaller organization starts to strain. Bottlenecks multiply, priorities compete and every new client lands on the same people.",
+            "approach": "We redesign the operating model, workflows and roles around where you are going, and turn it into a Transformation Playbook with a phased roadmap.",
+            "outcomes": [
+              "Workflows and roles built to scale",
+              "Clear owners, resources and governance for the change",
+              "Baselines and measures such as margin, capacity and cycle time"
+            ],
+            "tier": "02 · Transformation engagement"
+          },
+          {
+            "quote": "We rolled out AI, but the work hasn’t really changed.",
+            "problem": "Tools get layered onto old ways of working. Adoption stalls, people work around them and the value never shows up.",
+            "approach": "We decide with you where to automate, where AI should augment people and where human judgment stays, based on value and readiness, then redesign the work with the people who do it.",
+            "outcomes": [
+              "AI used where it pays off, not everywhere",
+              "Real adoption, because staff helped design it",
+              "Upskilling and reskilling pathways for affected roles"
+            ],
+            "tier": "02 · Transformation engagement"
+          },
+          {
+            "quote": "Our experienced people are leaving, and their knowledge goes with them.",
+            "problem": "How the work really gets done often lives in a few people’s heads. When they go, quality and capacity drop with them.",
+            "approach": "We run knowledge capture sprints and workforce readiness assessments to document critical know-how and plan for the roles you’ll need next.",
+            "outcomes": [
+              "Critical knowledge captured and shared",
+              "A clear picture of skills gaps and readiness",
+              "Roles and skills aligned with where you’re headed"
+            ],
+            "tier": "A knowledge capture sprint or 01 · Diagnostic"
+          },
+          {
+            "quote": "We have a plan, but nobody has time to lead it.",
+            "problem": "Day-to-day work always wins. Dependencies stall, teams pull in different directions and the plan stays a document.",
+            "approach": "A fractional transformation leader guides implementation alongside your team: aligning functions, resolving dependencies, supporting workforce transitions and tracking progress.",
+            "outcomes": [
+              "Senior leadership accountable for the change",
+              "Progress monitored, with room to course-correct",
+              "Internal capability to sustain it after we step back"
+            ],
+            "tier": "03 · Fractional leadership"
+          },
+          {
+            "quote": "The organizations we fund need help we can’t give them.",
+            "problem": "Investors and foundations see the same AI and workforce readiness gaps across their portfolio or grantees, but can’t fix them one organization at a time.",
+            "approach": "We design a sponsored cohort with you: a Diagnostic for each organization, shared peer sessions and a readout on common gaps and where to invest next.",
+            "outcomes": [
+              "Stronger, more ready companies or grantees",
+              "A cross-portfolio view of common gaps",
+              "A clear case for where to invest next"
+            ],
+            "tier": "A sponsored cohort"
+          }
+        ]
+      }
+      </script>
     </div>
+    <p class="pp-close">Technology, HR and strategy firms each look through one lens. <strong>We connect strategy, people, processes and technology</strong> to solve one defined business problem, and redesign work <em class="em-italic">with</em> people, not just for them.</p>
   </section>
 
   <!-- ===== WHAT WE OFFER ===== -->
-  <section class="section reveal" aria-label="What we offer">
+  <section class="section reveal" id="tiers" aria-label="What we offer">
     <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we offer</span>
     <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;margin:0 0 24px">Three ways in. <em class="em-italic">Start</em> at any one.</h2>
     <p class="lead" style="max-width:64ch;margin:0 0 40px">Each tier builds on the one before it, but you don't have to begin at Tier 1. We'll recommend an entry point based on where you are.</p>
