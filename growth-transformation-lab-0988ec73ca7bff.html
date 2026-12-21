@@ -17,6 +17,11 @@
 .hero-light .inner2{align-items:stretch}
 .hero-light .people-photo{aspect-ratio:auto}
 @media (max-width:820px){.hero-light .people-photo{aspect-ratio:5/4}}
+.band--split{text-align:left;padding:88px 32px}
+.band--split .inner{max-width:1080px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px}
+.band--split .band-copy{max-width:600px}
+.band--split h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0 0 10px}
+.band--split p{margin:0;max-width:none}
 .tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .tier-card{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:32px;display:flex;flex-direction:column}
 .tier-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
@@ -386,11 +391,14 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
   </section>
 
   <!-- ===== CTA ===== -->
-  <section class="band reveal" aria-label="Let's start with a conversation">
-    <div class="inner" style="position:relative;z-index:2">
-      <h2>Let's start with a conversation.</h2>
-      <p>Every engagement begins with a call: no agenda, no pitch. Just a chance to understand where your organization is and whether <strong class="lab-name">Optimistic Labs | Growth</strong> is the right fit.</p>
-      <div class="cta-row" style="justify-content:center"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
+  <section class="band band--split reveal" aria-label="Not sure where to start?">
+    <div class="inner">
+      <div class="band-copy">
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Not sure where to start?</span>
+        <h2>Tell us what's stuck. We'll suggest a <em class="em-italic">starting point</em>.</h2>
+        <p>Most clients start with a conversation, not a tier. A short call is enough to point you in the right direction.</p>
+      </div>
+      <a class="pill pill-primary" data-book>Start a Conversation</a>
     </div>
   </section>
 </main>
