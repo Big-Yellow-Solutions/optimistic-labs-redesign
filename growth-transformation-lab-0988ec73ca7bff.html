@@ -39,12 +39,10 @@ section[aria-label="What we offer"]{padding-bottom:40px}
 section[aria-label="How we work"].section--principles{padding-top:40px}
 .note{max-width:64ch;margin:40px 0 0;font-size:16px;line-height:1.65;color:var(--ink-soft)}
 .note strong{color:var(--ink);font-weight:600}
-.team-under{max-width:1080px;margin:56px 0 0}
-.team-under .roster-lead{max-width:64ch}
-.team-under .roster-panel{display:grid;grid-template-columns:1fr 1fr}
-.team-under .roster-row{border-bottom:0}
-.team-under .roster-row+.roster-row{border-left:1px solid var(--hair)}
-@media (max-width:820px){.team-under .roster-panel{grid-template-columns:1fr}.team-under .roster-row+.roster-row{border-left:0;border-top:1px solid var(--hair)}}
+.team-under{max-width:1080px;margin:64px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.team-under .roster-lead{margin:0;align-self:start;max-width:30ch;font-size:20px;line-height:1.5}
+.team-under .mosaic-photo{aspect-ratio:6/7}
+@media (max-width:820px){.team-under{grid-template-columns:1fr}.team-under .roster-lead{max-width:none;margin-bottom:8px}}
 .team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
 .team-grid .leader-name{margin-top:0}
 .team-grid .leader-bio+.leader-bio{margin-top:14px}
@@ -311,20 +309,20 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
     </div>
       <div class="team-under">
       <p class="roster-lead">Jaya leads the practice, backed by the full Optimistic Labs team.</p>
-      <div class="roster-panel">
-        <div class="roster-row">
-          <div class="roster-photo"><img src="assets/seth-cohen.jpg" alt="Seth Cohen" /></div>
-          <div>
-            <div class="roster-name-row"><span class="roster-name">Seth Cohen</span><span class="roster-role">Co-Founder</span></div>
-            <p class="roster-bio">25+ years across media, philanthropy, and civic leadership, most recently Chief Impact Officer at Forbes and founder of the Forbes Impact Lab.</p>
-          </div>
+      <div class="mosaic-card">
+        <div class="mosaic-photo"><img src="assets/seth-cohen.jpg" alt="Seth Cohen" /></div>
+        <div class="mosaic-card-body">
+          <span class="roster-name">Seth Cohen</span>
+          <span class="roster-role">Co-Founder</span>
+          <p class="roster-bio">25+ years across media, philanthropy, and civic leadership, most recently Chief Impact Officer at Forbes and founder of the Forbes Impact Lab.</p>
         </div>
-        <div class="roster-row">
-          <div class="roster-photo"><img src="assets/liz-russell.jpg" alt="Liz Russell" /></div>
-          <div>
-            <div class="roster-name-row"><span class="roster-name">Liz Russell</span><span class="roster-role">Co-Founder</span></div>
-            <p class="roster-bio">Turns complexity into clear, scalable systems. Most recently VP of Customer Success at Forerunner; earlier oversaw $2.6B+ in federal disaster-recovery funding.</p>
-          </div>
+      </div>
+      <div class="mosaic-card">
+        <div class="mosaic-photo"><img src="assets/liz-russell.jpg" alt="Liz Russell" /></div>
+        <div class="mosaic-card-body">
+          <span class="roster-name">Liz Russell</span>
+          <span class="roster-role">Co-Founder</span>
+          <p class="roster-bio">Turns complexity into clear, scalable systems. Most recently VP of Customer Success at Forerunner; earlier oversaw $2.6B+ in federal disaster-recovery funding.</p>
         </div>
       </div>
     </div>
