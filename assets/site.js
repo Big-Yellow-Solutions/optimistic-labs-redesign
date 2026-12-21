@@ -217,6 +217,54 @@
       grid.innerHTML = labsHtml + ctaHtml;
     });
 
+    /* ---- problem picker: choose a challenge, read the root cause / approach / outcomes (data-driven) ---- */
+    document.querySelectorAll('[data-problem-picker]').forEach(function(root){
+      var cfgEl = root.querySelector('script[data-problem-picker-config]');
+      if(!cfgEl) return;
+      var cfg;
+      try { cfg = JSON.parse(cfgEl.textContent); } catch(e){ return; }
+      var items = cfg.problems || [];
+      if(!items.length) return;
+      var active = 0;
+      var bullet = '<svg width="18" height="18" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B0A6FA" stroke-width="1.5"></circle><circle cx="11" cy="11" r="4.5" fill="#3D2FD4"></circle></svg>';
+      root.innerHTML =
+        '<div class="pp">'+
+          '<div class="pp-list" role="group" aria-label="Pick the challenge that sounds most like yours">'+
+            items.map(function(p,i){
+              return '<button class="pp-pick" type="button" data-idx="'+i+'" aria-pressed="'+(i===0?'true':'false')+'">'+
+                '<span class="pp-num" aria-hidden="true">'+String(i+1).padStart(2,'0')+'</span>'+
+                '<span>\u201c'+escHtml(p.quote)+'\u201d</span></button>';
+            }).join('')+
+          '</div>'+
+          '<div class="pp-panel" aria-live="polite"></div>'+
+        '</div>';
+      var picks = Array.prototype.slice.call(root.querySelectorAll('.pp-pick'));
+      var panel = root.querySelector('.pp-panel');
+      function renderPanel(animate){
+        var p = items[active];
+        panel.innerHTML =
+          '<div class="pp-block pp-block--cause"><p class="pp-label">What\u2019s really going on</p><p>'+escHtml(p.problem)+'</p></div>'+
+          '<div class="pp-block pp-block--approach"><p class="pp-label">How we\u2019d approach it</p><p>'+escHtml(p.approach)+'</p></div>'+
+          '<div class="pp-block"><p class="pp-label">What changes</p>'+
+            '<ul class="pp-outcomes">'+(p.outcomes||[]).map(function(o){ return '<li>'+bullet+'<span>'+escHtml(o)+'</span></li>'; }).join('')+'</ul>'+
+            '<div class="pp-foot"><p>Where most clients start: <strong>'+escHtml(p.tier)+'</strong></p>'+
+              '<a class="pp-link" href="'+escHtml(cfg.tierHref||'#tiers')+'">See the tiers '+
+              '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>'+
+          '</div>';
+        panel.classList.remove('is-in');
+        if(animate){ void panel.offsetWidth; panel.classList.add('is-in'); }
+      }
+      picks.forEach(function(btn,i){
+        btn.addEventListener('click', function(){
+          if(i===active) return;
+          active = i;
+          picks.forEach(function(b,k){ b.setAttribute('aria-pressed', k===i?'true':'false'); });
+          renderPanel(true);
+        });
+      });
+      renderPanel(false);
+    });
+
     /* ---- service-area audience switcher (data-driven) ---- */
     document.querySelectorAll('[data-svc-switch]').forEach(function(root){
       var cfgEl = root.querySelector('script[data-svc-switch-config]');
