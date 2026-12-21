@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Optimistic Labs | Growth &amp; Transformation</title>
-<meta name="description" content="Optimistic Labs | Growth &amp; Transformation helps organizations grow, scale and adapt by optimizing how people, processes and technology work together." />
+<title>Optimistic Labs | Growth</title>
+<meta name="description" content="Optimistic Labs | Growth helps organizations grow, scale and adapt by optimizing how people, processes and technology work together." />
 <!-- Unlisted preview: not linked anywhere, not in any sitemap or robots.txt, and kept out of search results. No canonical or social tags on purpose, so the URL is not repeated anywhere. Remove the robots/referrer tags below only when the page is ready to launch. -->
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
 <meta name="referrer" content="no-referrer" />
@@ -24,7 +24,6 @@
 .help-item p{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0}
 @media (max-width:1000px){.help-grid{grid-template-columns:repeat(2,1fr);gap:16px 32px}}
 @media (max-width:560px){.help-grid{grid-template-columns:1fr}}
-.lab-name{color:var(--violet-deep);font-weight:700}
 .tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .tier-card{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:32px;display:flex;flex-direction:column}
 .tier-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
@@ -35,14 +34,14 @@
 .tier-fit{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0;padding-top:22px;border-top:1px solid var(--hair)}
 .tier-fit strong{color:var(--ink);font-weight:700}
 @media (max-width:1000px){.tier-grid{grid-template-columns:1fr}}
+section[aria-label="What we offer"]{padding-bottom:40px}
+section[aria-label="How we work"].section--principles{padding-top:40px}
 .note{max-width:64ch;margin:40px 0 0;font-size:16px;line-height:1.65;color:var(--ink-soft)}
 .note strong{color:var(--ink);font-weight:600}
-.team-under{max-width:1080px;margin:56px 0 0}
-.team-under .roster-lead{max-width:64ch}
-.team-under .roster-panel{display:grid;grid-template-columns:1fr 1fr}
-.team-under .roster-row{border-bottom:0}
-.team-under .roster-row+.roster-row{border-left:1px solid var(--hair)}
-@media (max-width:820px){.team-under .roster-panel{grid-template-columns:1fr}.team-under .roster-row+.roster-row{border-left:0;border-top:1px solid var(--hair)}}
+.team-under{max-width:1080px;margin:64px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.team-under .roster-lead{margin:0;align-self:start;max-width:30ch;font-size:20px;line-height:1.5}
+.team-under .mosaic-photo{aspect-ratio:6/7}
+@media (max-width:820px){.team-under{grid-template-columns:1fr}.team-under .roster-lead{max-width:none;margin-bottom:8px}}
 .team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
 .team-grid .leader-name{margin-top:0}
 .team-grid .leader-bio+.leader-bio{margin-top:14px}
@@ -121,12 +120,12 @@
 
 <main>
   <!-- ===== HERO ===== -->
-  <section class="hero-light" aria-label="Optimistic Labs | Growth &amp; Transformation">
+  <section class="hero-light" aria-label="Optimistic Labs | Growth">
     <div class="inner2">
       <div class="hero-copy">
-        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Optimistic Labs | Growth &amp; Transformation</span>
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Optimistic Labs | Growth</span>
         <h1 class="display" style="font-size:clamp(38px,5.2vw,60px)">Growth stalls where people, process and technology stop <em class="em-italic">working together</em>.</h1>
-        <p class="lead"><strong class="lab-name">Optimistic Labs | Growth &amp; Transformation</strong> helps organizations grow, scale and adapt by optimizing how people, processes and technology work together.</p>
+        <p class="lead"><strong class="lab-name">Optimistic Labs | Growth</strong> helps organizations grow, scale and adapt by optimizing how people, processes and technology work together.</p>
         <div class="cta-row"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
       </div>
       <div class="people-photo">
@@ -217,7 +216,7 @@
   <section class="section reveal" aria-label="What we offer">
     <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />What we offer</span>
     <h2 class="h-sec" style="font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-0.02em;margin:0 0 24px">Three ways in. <em class="em-italic">Start</em> at any one.</h2>
-    <p class="lead" style="max-width:64ch;margin:0 0 40px">Each tier builds on the one before it, but you don't have to begin at the start. We'll recommend an entry point based on where you are.</p>
+    <p class="lead" style="max-width:64ch;margin:0 0 40px">Each tier builds on the one before it, but you don't have to begin at Tier 1. We'll recommend an entry point based on where you are.</p>
     <div class="tier-grid">
       <article class="tier-card">
         <div class="tier-top"><span class="tier-index">01</span><span class="tier-pill">4&ndash;6 weeks</span></div>
@@ -294,7 +293,7 @@
       </div>
       <div class="leader-col">
         <h3 class="leader-name">Jaya Pillai</h3>
-        <div class="leader-role">Lab Leader &middot; Growth &amp; Transformation</div>
+        <div class="leader-role">Lab Leader &middot; Growth</div>
         <p class="leader-bio">Jaya has 22 years of experience in technology and business leadership, including 14 at Amazon. She has built and scaled products, teams and organizations at different stages of growth, from leading strategy for a $500M+ business serving more than 25 million customers at Amazon to building the operating model for an AI product portfolio supporting over $40M in revenue at Blaize, an AI startup.</p>
         <p class="leader-bio">The most interesting roles in her career have shared one thing: no obvious solution and no playbook. She has built new products and programs, brought structure to complex portfolios and helped organizations scale. Her practical transformation experience includes aligning roles and capabilities to a multiyear roadmap at Amazon Kindle and leading workforce reskilling across an organization of more than 1,200 people. Her work centers on making sense of complexity, creating clarity and connecting strategy to execution.</p>
         <div class="leader-stats">
@@ -309,20 +308,20 @@
     </div>
       <div class="team-under">
       <p class="roster-lead">Jaya leads the practice, backed by the full Optimistic Labs team.</p>
-      <div class="roster-panel">
-        <div class="roster-row">
-          <div class="roster-photo"><img src="assets/seth-cohen.jpg" alt="Seth Cohen" /></div>
-          <div>
-            <div class="roster-name-row"><span class="roster-name">Seth Cohen</span><span class="roster-role">Co-Founder</span></div>
-            <p class="roster-bio">25+ years across media, philanthropy, and civic leadership, most recently Chief Impact Officer at Forbes and founder of the Forbes Impact Lab.</p>
-          </div>
+      <div class="mosaic-card">
+        <div class="mosaic-photo"><img src="assets/seth-cohen.jpg" alt="Seth Cohen" /></div>
+        <div class="mosaic-card-body">
+          <span class="roster-name">Seth Cohen</span>
+          <span class="roster-role">Co-Founder</span>
+          <p class="roster-bio">25+ years across media, philanthropy, and civic leadership, most recently Chief Impact Officer at Forbes and founder of the Forbes Impact Lab.</p>
         </div>
-        <div class="roster-row">
-          <div class="roster-photo"><img src="assets/liz-russell.jpg" alt="Liz Russell" /></div>
-          <div>
-            <div class="roster-name-row"><span class="roster-name">Liz Russell</span><span class="roster-role">Co-Founder</span></div>
-            <p class="roster-bio">Turns complexity into clear, scalable systems. Most recently VP of Customer Success at Forerunner; earlier oversaw $2.6B+ in federal disaster-recovery funding.</p>
-          </div>
+      </div>
+      <div class="mosaic-card">
+        <div class="mosaic-photo"><img src="assets/liz-russell.jpg" alt="Liz Russell" /></div>
+        <div class="mosaic-card-body">
+          <span class="roster-name">Liz Russell</span>
+          <span class="roster-role">Co-Founder</span>
+          <p class="roster-bio">Turns complexity into clear, scalable systems. Most recently VP of Customer Success at Forerunner; earlier oversaw $2.6B+ in federal disaster-recovery funding.</p>
         </div>
       </div>
     </div>
@@ -332,7 +331,7 @@
   <section class="band reveal" aria-label="Let's start with a conversation">
     <div class="inner" style="position:relative;z-index:2">
       <h2>Let's start with a conversation.</h2>
-      <p>Every engagement begins with a call: no agenda, no pitch. Just a chance to understand where your organization is and whether <strong class="lab-name">Optimistic Labs | Growth &amp; Transformation</strong> is the right fit.</p>
+      <p>Every engagement begins with a call: no agenda, no pitch. Just a chance to understand where your organization is and whether <strong class="lab-name">Optimistic Labs | Growth</strong> is the right fit.</p>
       <div class="cta-row" style="justify-content:center"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
     </div>
   </section>
