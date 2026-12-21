@@ -28,8 +28,8 @@
 .tier-card{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:32px;display:flex;flex-direction:column}
 .tier-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
 .tier-index{font-family:var(--serif);font-style:italic;font-weight:500;font-size:40px;line-height:1;color:var(--violet)}
-.tier-pill{font-size:14px;font-weight:600;line-height:1;padding:11px 16px;border-radius:999px;background:var(--violet-pale);color:var(--violet-deep);white-space:nowrap}
-.tier-card h3{font-size:clamp(22px,2vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0 0 14px}
+.tier-length{font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--violet-deep);margin:0 0 16px}
+.tier-card h3{font-size:clamp(22px,2vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0 0 10px}
 .tier-desc{font-size:17px;line-height:1.6;color:var(--ink-soft);margin:0 0 28px;flex:1}
 .tier-fit{font-size:16px;line-height:1.6;color:var(--ink-soft);margin:0;padding-top:22px;border-top:1px solid var(--hair)}
 .tier-fit strong{color:var(--ink);font-weight:700}
@@ -256,7 +256,7 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
           },
           {
             "label": "Sponsored engagement",
-            "blurb": "one sponsor funds the work for one or more organizations, often as a cohort.",
+            "blurb": "one sponsor funds the work for one or more organizations, often as a cohort, or one program serving several portfolio companies or grantees at once. We design it with the sponsor, run a diagnostic for each organization and hold shared sessions where participants learn from one another. The sponsor receives a cross-portfolio readout or a funder learning report, and organizations can continue into a transformation engagement or fractional leadership.",
             "offerings": [
               {
                 "title": "Investors and financial sponsors",
@@ -276,7 +276,6 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
                 ]
               }
             ],
-            "noteTop": "Sponsors work with us through cohorts: one program serving several portfolio companies or grantees at once. We design it with the sponsor, run a diagnostic for each organization and hold shared sessions where participants learn from one another. The sponsor receives a cross-portfolio readout or a funder learning report, and organizations can continue into a transformation engagement or fractional leadership.",
             "blurbLead": "Sponsored engagement:"
           }
         ]
@@ -292,20 +291,23 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
     <p class="lead" style="max-width:64ch;margin:0 0 40px">Each tier builds on the one before it, but you don't have to begin at Tier 1. We'll recommend an entry point based on where you are.</p>
     <div class="tier-grid">
       <article class="tier-card">
-        <div class="tier-top"><span class="tier-index">01</span><span class="tier-pill">4&ndash;6 weeks</span></div>
+        <div class="tier-top"><span class="tier-index">01</span></div>
         <h3>Diagnostic</h3>
+        <p class="tier-length">4&ndash;6 weeks</p>
         <p class="tier-desc">Find the real constraints and decide which opportunities to go after first.</p>
         <p class="tier-fit"><strong>Good fit if</strong> you know something&rsquo;s stuck but not exactly what.</p>
       </article>
       <article class="tier-card">
-        <div class="tier-top"><span class="tier-index">02</span><span class="tier-pill">3&ndash;6 months</span></div>
+        <div class="tier-top"><span class="tier-index">02</span></div>
         <h3>Transformation engagement</h3>
+        <p class="tier-length">3&ndash;6 months</p>
         <p class="tier-desc">Get aligned, design the solutions together, and get ready to execute.</p>
         <p class="tier-fit"><strong>Good fit if</strong> you know the priority and need a plan your team will actually adopt.</p>
       </article>
       <article class="tier-card">
-        <div class="tier-top"><span class="tier-index">03</span><span class="tier-pill">6&ndash;12 months &middot; retainer</span></div>
+        <div class="tier-top"><span class="tier-index">03</span></div>
         <h3>Fractional leadership</h3>
+        <p class="tier-length">6&ndash;12 months &middot; retainer</p>
         <p class="tier-desc">Senior leadership that guides implementation, tracks progress and makes the change last.</p>
         <p class="tier-fit"><strong>Good fit if</strong> the plan exists and you need someone to see it through.</p>
       </article>
