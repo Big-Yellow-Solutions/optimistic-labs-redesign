@@ -17,6 +17,13 @@
 .hero-light .inner2{align-items:stretch}
 .hero-light .people-photo{aspect-ratio:auto}
 @media (max-width:820px){.hero-light .people-photo{aspect-ratio:5/4}}
+.band--split{text-align:left;padding:88px 32px}
+.band--split .inner{max-width:1080px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px}
+.band--split .band-copy{max-width:600px}
+.band--split h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0 0 10px}
+.band--split p{margin:0;max-width:none}
+.quiz-cta{margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.quiz-cta p{margin:0;max-width:52ch;font-size:17px;line-height:1.55;color:var(--ink-soft)}
 .tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .tier-card{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:32px;display:flex;flex-direction:column}
 .tier-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
@@ -117,7 +124,7 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
         <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Optimistic Labs | Growth</span>
         <h1 class="display" style="font-size:clamp(38px,5.2vw,60px)">Growth stalls where people, process and technology stop <em class="em-italic">working together</em>.</h1>
         <p class="lead"><strong class="lab-name">Optimistic Labs | Growth</strong> helps organizations grow, scale and adapt by optimizing how people, processes and technology work together.</p>
-        <div class="cta-row"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
+        <div class="cta-row"><a class="pill pill-primary" data-book>Connect with Jaya</a><a class="pill pill-outline" href="/growth-tier-quiz-0988ec73ca7bff">Find Your Starting Point</a></div>
       </div>
       <div class="people-photo">
         <img src="assets/data-ai-lab-hero.jpg" alt="A presenter at a whiteboard leading a working session with four colleagues around a table" />
@@ -206,6 +213,10 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
       </script>
     </div>
     <p class="pp-close">Technology, HR and strategy firms each look through one lens. <strong>We connect strategy, people, processes and technology</strong> to solve one defined business problem, and redesign work <em class="em-italic">with</em> people, not just for them.</p>
+    <div class="quiz-cta">
+      <p>Not sure which of these sounds like you? Answer five quick questions and we'll point you to a starting place.</p>
+      <a class="pill pill-outline" href="/growth-tier-quiz-0988ec73ca7bff">Find Your Starting Point</a>
+    </div>
   </section>
 
   <!-- ===== WHO WE WORK WITH ===== -->
@@ -219,32 +230,54 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
         "audiences": [
           {
             "label": "Direct engagement",
-            "blurb": "Organizations fund their own transformation.",
+            "blurb": "your organization funds its own transformation and works with us one-to-one.",
             "offerings": [
               {
-                "title": "Growth and scale",
-                "desc": "Technology-enabled professional services firms with $5M–$50M in revenue (our initial focus is $5M–$25M): IT services, digital and AI consultancies, systems integrators and software engineering firms. We typically work with founders, CEOs, managing partners and COOs facing stalled growth, margin pressure, capacity constraints or competing priorities."
+                "title": "Growth-oriented businesses",
+                "desc": "Companies ready to scale without breaking how the work gets done.",
+                "tags": [
+                  "Revenue",
+                  "Margin",
+                  "Capacity",
+                  "Operational efficiency"
+                ]
               },
               {
-                "title": "Workforce transformation",
-                "desc": "Mid-size nonprofits, health and human services providers and mission-driven companies, roughly 50–1,000 staff, facing AI-driven changes to work, capability gaps, stalled adoption or loss of institutional knowledge. Workforce-sector nonprofits are also a fit when programs need to adapt to changing labor markets and their own operational needs."
+                "title": "Mission-driven organizations",
+                "desc": "Nonprofits and mission-led teams building the capacity to do more.",
+                "tags": [
+                  "Mission impact",
+                  "Workforce capability",
+                  "Service capacity"
+                ]
               }
-            ]
+            ],
+            "blurbLead": "Direct engagement:"
           },
           {
             "label": "Sponsored engagement",
-            "blurb": "One sponsor funds one or more organizations.",
+            "blurb": "one sponsor funds the work for one or more organizations, often as a cohort.",
             "offerings": [
               {
-                "title": "Investors",
-                "desc": "Venture capital, private equity and growth equity firms concerned with AI and workforce readiness across their portfolio. An investor can sponsor a cohort for its portfolio companies."
+                "title": "Investors and financial sponsors",
+                "desc": "VC, PE and other investors strengthening companies across a portfolio.",
+                "tags": [
+                  "Portfolio value creation",
+                  "Organizational readiness"
+                ]
               },
               {
-                "title": "Grantmakers",
-                "desc": "Foundations investing in workforce development can sponsor engagements or cohorts for their grantees."
+                "title": "Foundations and grantmakers",
+                "desc": "Funders investing in the capacity of the organizations they support.",
+                "tags": [
+                  "Grantee capacity",
+                  "Workforce outcomes",
+                  "Mission impact"
+                ]
               }
             ],
-            "note": "Sponsors work with us through cohorts: one program serving several portfolio companies or grantees at once. We design it with the sponsor, run a diagnostic for each organization and hold shared sessions where participants learn from one another. The sponsor receives a cross-portfolio readout or a funder learning report, and organizations can continue into a transformation engagement or fractional leadership."
+            "note": "Sponsors work with us through cohorts: one program serving several portfolio companies or grantees at once. We design it with the sponsor, run a diagnostic for each organization and hold shared sessions where participants learn from one another. The sponsor receives a cross-portfolio readout or a funder learning report, and organizations can continue into a transformation engagement or fractional leadership.",
+            "blurbLead": "Sponsored engagement:"
           }
         ]
       }
@@ -276,6 +309,10 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
         <p class="tier-desc">Senior leadership that guides implementation, tracks progress and makes the change last.</p>
         <p class="tier-fit"><strong>Good fit if</strong> the plan exists and you need someone to see it through.</p>
       </article>
+    </div>
+    <div class="quiz-cta">
+      <p>Not sure which tier fits? Answer five quick questions and get a recommended starting point.</p>
+      <a class="pill pill-outline" href="/growth-tier-quiz-0988ec73ca7bff">Find Your Starting Point</a>
     </div>
   </section>
 
@@ -364,11 +401,14 @@ section[aria-label="How we work"].section--principles{padding-top:40px}
   </section>
 
   <!-- ===== CTA ===== -->
-  <section class="band reveal" aria-label="Let's start with a conversation">
-    <div class="inner" style="position:relative;z-index:2">
-      <h2>Let's start with a conversation.</h2>
-      <p>Every engagement begins with a call: no agenda, no pitch. Just a chance to understand where your organization is and whether <strong class="lab-name">Optimistic Labs | Growth</strong> is the right fit.</p>
-      <div class="cta-row" style="justify-content:center"><a class="pill pill-primary" data-book>Connect with Jaya</a></div>
+  <section class="band band--split reveal" aria-label="Not sure where to start?">
+    <div class="inner">
+      <div class="band-copy">
+        <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />Not sure where to start?</span>
+        <h2>Tell us what's stuck. We'll suggest a <em class="em-italic">starting point</em>.</h2>
+        <p>Most clients start with a conversation, not a tier. A short call is enough to point you in the right direction.</p>
+      </div>
+      <a class="pill pill-primary" data-book>Start a Conversation</a>
     </div>
   </section>
 </main>
