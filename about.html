@@ -65,9 +65,6 @@
 .news-band{max-width:none;background:var(--violet-pale);padding:0}
 .news-band .inner{max-width:1400px;margin:0 auto;padding:80px 32px}
 .news-band .eyebrow{color:var(--violet)}
-.news-subscribe{margin-top:32px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
-.news-subscribe h2{font-size:var(--h3);margin:0;flex:none}
-.news-subscribe [data-supascribe-subscribe]{flex:1;min-width:280px}
 </style>
 <script src="assets/consent.js"></script>
 </head>
@@ -234,19 +231,14 @@
     </div>
   </section>
 
-  <!-- ===== LATEST FROM OL + NEWSLETTER SIGNUP (combined, full-bleed, Supascribe embeds) ===== -->
+  <!-- ===== LATEST FROM OL + THE WEEKLY SIGNUP (combined, full-bleed; feed is a Supascribe embed) ===== -->
   <section class="section news-band reveal" aria-label="The latest from Optimistic Labs and newsletter signup">
     <div class="inner">
-      <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />The newsletter</span>
       <h2 class="h-sec">The <em class="em-italic">latest</em> from Optimistic Labs.</h2>
       <!-- Feed embed code -->
       <div data-supascribe-embed-id="739893412643" data-supascribe-feed></div>
 
-      <div class="news-subscribe">
-        <h2 class="h-sec">Get it straight to your <em class="em-italic">inbox</em>.</h2>
-        <!-- Subscribe embed code -->
-        <div data-supascribe-embed-id="193078040495" data-supascribe-subscribe></div>
-      </div>
+      <div data-weekly-form="section" data-weekly-page="About"></div>
     </div>
   </section>
 
@@ -287,7 +279,7 @@
 <footer class="footer" data-site-footer></footer>
 
 <script src="assets/site.js"></script>
-<!-- Supascribe loader (newsletter feed + subscribe embeds) -->
+<!-- Supascribe loader (newsletter feed embed) -->
 <script src="https://js.supascribe.com/v1/loader/4FRyWbKbkShk3nGqWqq3HTijyR82.js" async></script>
 </body>
 </html>

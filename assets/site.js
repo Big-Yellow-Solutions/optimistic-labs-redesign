@@ -86,6 +86,69 @@
           '</div>'+
         '</div>';
     });
+    /* ---- The Weekly signup: one form, three looks: <div data-weekly-form="page|section|card" data-weekly-page="..."> ---- */
+    document.querySelectorAll('[data-weekly-form]').forEach(function(root,n){
+      var look=root.getAttribute('data-weekly-form'), pageName=root.getAttribute('data-weekly-page')||'Weekly page';
+      var id='weekly'+n, privacy='<a href="/privacy">Privacy Policy</a>';
+      var listTitle='You\'re on the <em class="em-italic">list</em>.';
+      var headed='The next issue of The Weekly is headed to <strong data-weekly-sent></strong>.';
+      var spam='To keep it out of spam, add <strong>'+CONFIG.contactEmail+'</strong> to your contacts.';
+      var intro, done;
+      if(look==='section'){
+        intro='<div class="weekly-intro"><h3 class="weekly-title">Get The Weekly in your <em class="em-italic">inbox</em></h3>'+
+          '<p>A big idea, people worth knowing, opportunities worth a look, and one small thing to try.</p></div>';
+        done='<h3 class="weekly-title">'+listTitle+'</h3><p>'+headed+' '+spam+'</p>';
+      } else if(look==='card'){
+        intro='<div class="weekly-intro"><h2 class="weekly-title">'+
+          (pageName==='404'?'Before you go, get The Weekly':'While you wait, get The Weekly')+'</h2>'+
+          '<p>A big idea, people worth knowing, opportunities worth a look, and one small thing to try. Once a week.</p></div>';
+        done='<h2 class="weekly-title">'+listTitle+'</h2><p>'+headed+' '+spam+'</p>';
+      } else {
+        intro='<div class="weekly-intro"><h2 class="weekly-title">Get the next issue</h2></div>';
+        done='<img class="weekly-star" src="/assets/star.svg" alt="" /><h2 class="weekly-title">'+listTitle+'</h2>'+
+          '<p>'+headed+'</p><p>'+spam+'</p><a class="pill pill-primary weekly-btn" href="/#labs">Explore the Labs</a>';
+      }
+      root.className='weekly weekly--'+look;
+      root.innerHTML=
+        '<div class="weekly-ask">'+intro+
+          '<form class="weekly-form" novalidate>'+
+            '<div class="weekly-fields">'+
+              '<div class="field"><label for="'+id+'-name">First name <span class="weekly-optional">(optional)</span></label>'+
+                '<input id="'+id+'-name" type="text" name="firstName" autocomplete="given-name" /></div>'+
+              '<div class="field"><label for="'+id+'-email">Email</label>'+
+                '<input id="'+id+'-email" type="email" name="email" autocomplete="email" required /></div>'+
+            '</div>'+
+            '<div class="hp-field" aria-hidden="true"><label for="'+id+'-hp">Leave this field blank</label><input id="'+id+'-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>'+
+            '<div class="weekly-actions">'+
+              '<button type="submit" class="pill pill-primary weekly-btn">Subscribe to The Weekly</button>'+
+              '<div class="form-error" role="alert"><p>That didn\'t go through. Please try again, or email <a href="mailto:'+CONFIG.contactEmail+'">'+CONFIG.contactEmail+'</a> and we\'ll add you.</p></div>'+
+              '<p class="weekly-fine">Free. One issue a week, plus a short note when we launch something new. Unsubscribe anytime. See our '+privacy+'.</p>'+
+            '</div>'+
+          '</form>'+
+        '</div>'+
+        '<div class="weekly-done" role="status" tabindex="-1" hidden>'+done+'</div>';
+
+      var form=root.querySelector('form'), ask=root.querySelector('.weekly-ask'), ok=root.querySelector('.weekly-done');
+      var email=form.elements.email, btn=form.querySelector('button'), error=form.querySelector('.form-error');
+      email.addEventListener('input',function(){ if(email.getAttribute('aria-invalid')) clearErr(email); });
+      form.addEventListener('submit',function(e){
+        e.preventDefault();
+        if(btn.disabled) return;
+        var v=email.value.trim();
+        if(!EMAIL_RE.test(v)){ setErr(email,v?'Enter a valid email address.':'Email is required.'); email.focus(); return; }
+        clearErr(email);
+        error.classList.remove('show');
+        btn.disabled=true;
+        deliver({Name:form.elements.firstName.value.trim(),Email:v,Source:'The Weekly signup · '+pageName,
+          _interest:'weekly',_subscribe:'yes',_gotcha:form.elements._gotcha.value},'New subscriber · The Weekly',function(){
+          ok.querySelector('[data-weekly-sent]').textContent=v;
+          ask.hidden=true; ok.hidden=false; ok.focus();
+        },function(){
+          btn.disabled=false; error.classList.add('show'); btn.focus();
+        });
+      });
+    });
+
     document.querySelectorAll('[data-lab-team]').forEach(function(root){
       var cfgEl = root.querySelector('script[data-lab-team-config]');
       if(!cfgEl) return;
@@ -703,7 +766,7 @@
       startAutoplay();
     });
 
-    /* ---- forms (newsletter + contact): validate + mailto/endpoint submit ---- */
+    /* ---- forms (The Weekly + contact): validate + mailto/endpoint submit ---- */
     var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     function setErr(input,msg){
       input.setAttribute('aria-invalid','true');
@@ -726,24 +789,6 @@
         window.location.href=mailtoHref(payload,subject);
         onSuccess();
       }
-    }
-
-    var newsForm=document.getElementById('newsForm');
-    if(newsForm){
-      var newsEmail=newsForm.querySelector('input[type=email]'), newsNote=document.getElementById('newsNote');
-      newsEmail.addEventListener('input',function(){ if(newsEmail.getAttribute('aria-invalid')) clearErr(newsEmail); });
-      newsForm.addEventListener('submit',function(e){
-        e.preventDefault();
-        var v=(newsEmail.value||'').trim();
-        if(!EMAIL_RE.test(v)){ setErr(newsEmail,v?'Enter a valid email address.':'Email is required.'); newsEmail.focus(); return; }
-        clearErr(newsEmail); flashBtn(newsForm.querySelector('button'));
-        var newsPayload={Email:v,Source:'Newsletter signup'}, newsSubject='Newsletter signup · Optimistic Labs';
-        deliver(newsPayload,newsSubject,function(){
-          if(newsNote) newsNote.classList.add('show'); newsEmail.value='';
-        },function(){
-          window.location.href=mailtoHref(newsPayload,newsSubject);
-        });
-      });
     }
 
     var contactForm=document.getElementById('contactForm');
