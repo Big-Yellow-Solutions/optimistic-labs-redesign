@@ -29,6 +29,7 @@
   var INTEREST_BY_PAGE = {
     'faith':'faith','democracy':'democracy','impact':'impact',
     'israel':'israel',
+    'data-ai-lab-82b31ab19bee10':'data',
     'become-a-lab-leader':'lab-leader','lab-leader-application':'lab-leader','lab-leader-quiz':'lab-leader'
   };
   var pageInterest = INTEREST_BY_PAGE[thisPage.replace(/\.html$/,'')];
@@ -751,6 +752,8 @@
       var cf={name:document.getElementById('cf-name'),email:document.getElementById('cf-email'),message:document.getElementById('cf-message')};
       var cfInterest=document.getElementById('cf-interest'), cfSubscribe=document.getElementById('cf-subscribe');
       if(cfInterest){
+        /* Data & AI is unlisted until launch, so its option only appears when arriving from that page */
+        if(/[?&]interest=data(&|$)/i.test(location.search)) cfInterest.add(new Option('Optimistic Labs | Data & AI','data'));
         var wanted=(new URLSearchParams(location.search).get('interest')||'').toLowerCase();
         for(var oi=0;oi<cfInterest.options.length;oi++){ if(cfInterest.options[oi].value===wanted){ cfInterest.value=wanted; break; } }
       }
