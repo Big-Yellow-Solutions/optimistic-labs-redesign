@@ -32,10 +32,15 @@
 @media (max-width:820px){.cs-card{grid-template-columns:1fr}.cs-cover{min-height:0;gap:36px}.cs-body{padding:28px 24px 32px}}
 .pod-band{max-width:none;background:var(--violet-pale);padding:0}
 .pod-band .inner{max-width:1080px;margin:0 auto;padding:80px 32px}
-.pod-player{margin-top:32px;height:200px;border-radius:12px;overflow:hidden;background:var(--card)}
-.pod-player[hidden]{display:none}
-.pod-player iframe{display:block;width:100%;height:100%;border:0}
-.pod-band .inner>.pill{margin-top:24px}
+.pod-card{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:var(--card);border:1px solid var(--hair);border-radius:20px;overflow:hidden;margin-top:36px}
+.pod-cover{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.pod-body{padding:36px 44px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0}
+.pod-body h3{font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0}
+.pod-by{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.pod-body p{font-size:16.5px;line-height:1.6;color:var(--ink-soft);margin:0;max-width:44ch}
+.pod-audio{width:100%;margin-top:6px}
+.pod-body [hidden]{display:none}
+@media (max-width:820px){.pod-card{grid-template-columns:1fr}.pod-body{padding:26px 24px 30px}}
 /* let the open menu spill past its section and sit above the next one */
 .hero-light,.section:has(.contact-menu[open]),.band:has(.contact-menu[open]){overflow:visible;position:relative}
 .hero-light:has(.contact-menu[open]),.section:has(.contact-menu[open]){z-index:30}
@@ -49,9 +54,6 @@
 .contact-panel strong{display:block;font-family:var(--sans);font-weight:600;font-size:14px;color:var(--ink)}
 .contact-panel span{display:block;font-family:var(--sans);font-size:13px;color:var(--warm-gray);overflow-wrap:anywhere}
 .band .contact-panel{left:50%;transform:translateX(-50%)}
-.call-line{font-family:var(--sans);font-size:15px;margin:14px 0 0}
-.call-line a{color:inherit;font-weight:600;white-space:nowrap}
-.band .call-line{margin:14px auto 0}
 .team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start;max-width:1080px}
 .team-grid .leader-name{margin-top:0}
 .team-grid .leader-photo-lg a{position:absolute;inset:0;display:block}
@@ -145,12 +147,11 @@
             </summary>
             <div class="contact-panel">
               <a href="tel:+17162017150"><strong>Call Bob</strong><span>716-201-7150</span></a>
-              <a href="mailto:rlytle@centri-analytics.com"><strong>Email Bob</strong><span>rlytle@centri-analytics.com</span></a>
+              <a href="mailto:rlytle@optimisticlabs.com"><strong>Email Bob</strong><span>rlytle@optimisticlabs.com</span></a>
               <a data-book><strong>Send a message</strong><span>Use our contact form</span></a>
             </div>
           </details>
         </div>
-        <p class="call-line">Or call <a href="tel:+17162017150">716-201-7150</a></p>
       </div>
       <div class="people-photo">
         <img src="assets/data-ai-lab-hero.jpg" alt="A presenter at a whiteboard leading a working session with four colleagues around a table" />
@@ -328,7 +329,7 @@
             </summary>
             <div class="contact-panel">
               <a href="tel:+17162017150"><strong>Call Bob</strong><span>716-201-7150</span></a>
-              <a href="mailto:rlytle@centri-analytics.com"><strong>Email Bob</strong><span>rlytle@centri-analytics.com</span></a>
+              <a href="mailto:rlytle@optimisticlabs.com"><strong>Email Bob</strong><span>rlytle@optimisticlabs.com</span></a>
               <a data-book><strong>Send a message</strong><span>Use our contact form</span></a>
             </div>
           </details>
@@ -342,9 +343,17 @@
     <div class="inner">
       <span class="eyebrow"><img class="star" src="assets/star.svg" alt="" />The podcast</span>
       <h2 class="h-sec" style="margin:0">Curious <em class="em-italic">Data</em>, hosted by Bob.</h2>
-      <p class="lead" style="max-width:64ch;margin-top:16px">Conversations about where data comes from, who trusts it and what AI changes.</p>
-      <div class="pod-player" data-latest-episode="https://feeds.captivate.fm/curious-data/" hidden></div>
-      <a class="pill pill-primary" href="https://curious-data.captivate.fm/" target="_blank" rel="noopener noreferrer">Listen to Curious Data</a>
+      <article class="pod-card" data-latest-episode="https://feeds.captivate.fm/curious-data/">
+        <img class="pod-cover" src="https://artwork.captivate.fm/984555d2-04d7-4bae-bb91-243a991424f4/FINAL-COMPRESSED-CURIOUS-DATA-COVER.jpg?width=900&amp;height=900" alt="Curious Data with Robert Lytle cover art" width="900" height="900" />
+        <div class="pod-body">
+          <span class="chip" data-ep-chip hidden>Latest episode</span>
+          <h3 data-ep-title>Curious people ask the best questions</h3>
+          <span class="pod-by" data-ep-date hidden></span>
+          <p data-ep-summary>Conversations about where data comes from, who trusts it and what AI changes.</p>
+          <audio class="pod-audio" controls preload="none" hidden></audio>
+          <a class="pill pill-primary" href="https://curious-data.captivate.fm/" target="_blank" rel="noopener noreferrer">Listen to Curious Data</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -360,12 +369,11 @@
           </summary>
           <div class="contact-panel">
             <a href="tel:+17162017150"><strong>Call Bob</strong><span>716-201-7150</span></a>
-            <a href="mailto:rlytle@centri-analytics.com"><strong>Email Bob</strong><span>rlytle@centri-analytics.com</span></a>
+            <a href="mailto:rlytle@optimisticlabs.com"><strong>Email Bob</strong><span>rlytle@optimisticlabs.com</span></a>
             <a data-book><strong>Send a message</strong><span>Use our contact form</span></a>
           </div>
         </details>
       </div>
-      <p class="call-line">Or call <a href="tel:+17162017150">716-201-7150</a></p>
     </div>
   </section>
 </main>
@@ -386,24 +394,30 @@
     menus.forEach(function(m){ if(m.open){ m.open=false; m.querySelector('summary').focus(); } });
   });
 
-  /* latest podcast episode. If the feed can't be read, the "Listen" link still works */
-  var slot=document.querySelector('[data-latest-episode]');
-  if(!slot||!window.fetch) return;
-  fetch(slot.getAttribute('data-latest-episode'))
+  /* latest podcast episode. If the feed can't be read, the cover and "Listen" link still work */
+  var card=document.querySelector('[data-latest-episode]');
+  if(!card||!window.fetch) return;
+  var ITUNES='http://www.itunes.com/dtds/podcast-1.0.dtd';
+  function text(node,tag){ var e=node.getElementsByTagName(tag)[0]; return e?e.textContent.trim():''; }
+  fetch(card.getAttribute('data-latest-episode'))
     .then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
     .then(function(xml){
       var items=[].slice.call(new DOMParser().parseFromString(xml,'text/xml').getElementsByTagName('item'));
-      function when(i){ var d=i.getElementsByTagName('pubDate')[0]; return d?Date.parse(d.textContent)||0:0; }
+      function when(i){ return Date.parse(text(i,'pubDate'))||0; }
       items.sort(function(x,y){ return when(y)-when(x); });
-      var audio=items[0]&&items[0].getElementsByTagName('enclosure')[0];
-      var id=audio&&/episode\/([0-9a-f-]{36})\./i.exec(audio.getAttribute('url')||'');
-      if(!id) return;
-      var frame=document.createElement('iframe');
-      frame.src='https://player.captivate.fm/episode/'+id[1];
-      frame.title='Latest episode of Curious Data';
-      frame.allow='clipboard-write';
-      slot.appendChild(frame);
-      slot.hidden=false;
+      var item=items[0]; if(!item) return;
+      var enc=item.getElementsByTagName('enclosure')[0], url=enc?enc.getAttribute('url')||'':'';
+      var title=text(item,'title').replace(/^\d+\s*\|\s*/,'');
+      if(!title||url.indexOf('https://')!==0) return;
+      function show(sel,value){ var el=card.querySelector(sel); if(value) el.textContent=value; el.hidden=false; }
+      show('[data-ep-chip]'); show('[data-ep-title]',title);
+      if(when(item)) show('[data-ep-date]',new Date(when(item)).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}));
+      /* the summary is the first paragraph of the show notes */
+      var first=new DOMParser().parseFromString(text(item,'description'),'text/html').querySelector('p');
+      if(first&&first.textContent.trim()) show('[data-ep-summary]',first.textContent.trim());
+      var art=item.getElementsByTagNameNS(ITUNES,'image')[0], href=art?art.getAttribute('href')||'':'';
+      if(href.indexOf('https://artwork.captivate.fm/')===0) card.querySelector('.pod-cover').src=href+'?width=900&height=900';
+      var audio=card.querySelector('.pod-audio'); audio.src=url; audio.setAttribute('aria-label','Play '+title); audio.hidden=false;
     })
     .catch(function(){});
 })();
