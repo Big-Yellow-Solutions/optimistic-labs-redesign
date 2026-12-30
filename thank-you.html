@@ -45,24 +45,7 @@
 
 .ty-lead{font-family:var(--sans);font-size:18px;line-height:1.6;max-width:52ch;color:rgba(255,255,255,.82);margin:0}
 
-.ty-card{width:100%;box-sizing:border-box;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
-  border-radius:14px;padding:26px 28px}
-.ty-card-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}
-.ty-card-icon{width:38px;height:38px;flex:none;border-radius:10px;background:rgba(255,255,255,.12);
-  display:flex;align-items:center;justify-content:center;color:#fff;font-size:19px}
-.ty-card-title{font-family:var(--head);font-weight:500;font-size:22px;line-height:1.2;letter-spacing:-.01em;
-  color:#fff;margin:0}
-.ty-card-sub{font-family:var(--sans);font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.7);margin-top:4px}
-
-/* theme the injected Supascribe form to match the violet-deep surface */
-.ty-card [data-supascribe-subscribe]{display:flex!important;flex-wrap:wrap;align-items:stretch;gap:10px}
-.ty-card [data-supascribe-subscribe],
-.ty-card [data-supascribe-subscribe] *:not(input):not(button){border:none!important;box-shadow:none!important;
-  outline:none!important;background:transparent!important}
-.ty-card [data-supascribe-subscribe] input{flex:1;min-width:200px;background:#fff!important;color:var(--ink)!important;
-  border:1px solid var(--hair)!important;border-radius:12px!important;font-family:var(--sans)!important}
-.ty-card [data-supascribe-subscribe] button{background:#fff!important;color:var(--violet-deep)!important;
-  border:1px solid #fff!important;border-radius:8px!important;font-family:var(--sans)!important}
+.ty-card{width:100%}
 
 .ty-follow{width:100%}
 .ty-follow-label{font-family:var(--sans);font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;
@@ -92,7 +75,6 @@
 @media (max-width:480px){
   .ty-band{padding:56px 22px 72px}
   .ty-headline{font-size:34px}
-  .ty-card{padding:22px 20px}
 }
 </style>
 <script src="assets/consent.js"></script>
@@ -178,14 +160,7 @@
     <p class="ty-lead">Your message has been sent our way. Someone from the Optimistic Labs team will be in touch shortly — we look forward to connecting!</p>
 
     <div class="ty-card" data-ty-newsletter>
-      <div class="ty-card-head">
-        <span class="ty-card-icon"><i class="ph ph-envelope-simple" aria-hidden="true"></i></span>
-        <div>
-          <h2 class="ty-card-title">While you wait, stay in the loop</h2>
-          <p class="ty-card-sub">Occasional notes on what we're building and learning. No noise.</p>
-        </div>
-      </div>
-      <div data-supascribe-embed-id="193078040495" data-supascribe-subscribe></div>
+      <div data-weekly-form="card" data-weekly-page="Thank-you"></div>
     </div>
 
     <div class="ty-follow">
@@ -227,8 +202,6 @@
 <footer class="footer" data-site-footer></footer>
 
 <script src="assets/site.js"></script>
-<!-- Supascribe loader (newsletter subscribe embed) -->
-<script src="https://js.supascribe.com/v1/loader/4FRyWbKbkShk3nGqWqq3HTijyR82.js" async></script>
 
 <script>
 (function(){

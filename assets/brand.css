@@ -547,6 +547,71 @@ p{max-width:64ch}
 .form-error p{margin:0;font-size:14px;line-height:1.5;color:#a23b2a;max-width:none}
 .form-error .pill{padding:9px 18px;font-size:13px}
 
+/* ---------- The Weekly signup (markup from site.js [data-weekly-form]) ---------- */
+.weekly{width:100%}
+.weekly [hidden]{display:none!important}
+.weekly-ask,.weekly-form{display:flex;flex-direction:column;gap:16px}
+.weekly-title{font-size:27px;line-height:1.15}
+.weekly-title .em-italic{font-size:1.1em}
+.weekly-intro p{margin-top:8px}
+.weekly-fields{display:flex;flex-direction:column;gap:16px}
+.weekly .field{min-width:0}
+.weekly .field label{font-size:14px;letter-spacing:0}
+.weekly-optional{font-weight:400;color:#5f5a52}
+.weekly .field input{border-color:#8d86b8}
+.weekly .field input:focus{outline:2px solid var(--violet-deep);outline-offset:1px;box-shadow:none}
+.weekly .field-err{font-size:14px;line-height:1.4;margin-top:0}
+.weekly-actions{display:flex;flex-direction:column;gap:16px}
+.weekly-btn{justify-content:center;min-height:52px;font-size:16px;font-weight:600}
+.weekly-btn:disabled{opacity:.6;cursor:default;transform:none}
+.weekly-fine{font-size:14px;line-height:1.5;color:#5f5a52}
+.weekly-fine a{text-decoration:underline}
+.weekly .form-error{margin-top:0;background:#fbf3f1;border-color:#e3c4bd}
+.weekly .form-error p{font-size:15px;color:#8a2f20}
+.weekly .form-error a{font-weight:600;text-decoration:underline}
+.weekly-done{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.weekly .weekly-done:focus{outline:none}
+.weekly-done strong{overflow-wrap:anywhere}
+
+/* white cards: Weekly page, homepage, About */
+.weekly--page,.weekly--section{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(24px,3.4vw,44px);text-align:left}
+.weekly--page .weekly-fine{order:1}
+.weekly--page .weekly-done .em-italic,.weekly--section .em-italic{color:var(--violet-deep)}
+.weekly-star{width:36px;height:36px}
+.weekly--page .weekly-done .weekly-title{font-size:34px}
+
+.weekly--section{margin-top:32px}
+.weekly--section .weekly-title{font-size:clamp(28px,3vw,36px);text-wrap:balance}
+.weekly--section .weekly-ask{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:28px clamp(32px,5vw,64px)}
+.weekly--section .weekly-intro{flex:1 1 280px;min-width:0}
+.weekly--section .weekly-form{flex:1.7 1 300px;min-width:0}
+
+/* side-by-side fields and button row */
+.weekly--section .weekly-fields,.weekly--card .weekly-fields{flex-direction:row;flex-wrap:wrap;align-items:flex-start}
+.weekly--section .field:first-child,.weekly--card .field:first-child{flex:1 1 180px}
+.weekly--section .field:last-child,.weekly--card .field:last-child{flex:1.5 1 220px}
+.weekly--section .weekly-actions,.weekly--card .weekly-actions{flex-direction:row;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.weekly--section .weekly-fine,.weekly--card .weekly-fine{flex:1 1 240px}
+.weekly--section .form-error,.weekly--card .form-error{flex:1 1 100%;order:1}
+
+/* purple card: thank-you, 404 */
+.weekly--card{background:#4b3ed8;border:1px solid #6a5fe0;border-radius:14px;padding:clamp(22px,3.5vw,30px);color:#fff;text-align:left}
+.weekly--card .weekly-title{color:#fff;font-size:26px;font-weight:600}
+.weekly--card .weekly-title .em-italic{color:#d9d4fd}
+.weekly--card p{color:#eceafe;font-size:16px;line-height:1.5;max-width:none}
+.weekly--card .weekly-fine{font-size:14px}
+.weekly--card a{color:#fff}
+.weekly--card .field label{color:#fff}
+.weekly--card .weekly-optional{color:#eceafe}
+.weekly--card .field input{border-color:#fff}
+.weekly--card .field input:focus{outline:3px solid var(--violet-light)}
+.weekly--card .field-err{color:#ffe1da;font-weight:600}
+.weekly--card .weekly-btn{background:#fff;color:var(--violet-deep)}
+.weekly--card .weekly-btn:hover{background:var(--violet-pale)}
+.weekly--card :focus-visible{outline:2px solid #fff;outline-offset:3px}
+.weekly--card .form-error p,.weekly--card .form-error a{color:#8a2f20;font-size:15px}
+.weekly--card .form-error :focus-visible{outline-color:#8a2f20}
+
 /* ---------- FAQ ---------- */
 .faq{display:flex;flex-direction:column;gap:0;margin-top:10px;border-top:1px solid var(--hair)}
 .faq details{border-bottom:1px solid var(--hair)}

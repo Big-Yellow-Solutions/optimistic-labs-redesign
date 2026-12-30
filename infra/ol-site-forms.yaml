@@ -54,7 +54,7 @@ Parameters:
     Default: '{}'
     Description: >
       JSON map of interest key to Kit tag id, for example
-      {"general":111,"faith":222,"democracy":333,"impact":444,"israel":555,"alumni":666,"lab-leader":777,"growth":888}.
+      {"general":111,"faith":222,"democracy":333,"impact":444,"israel":555,"alumni":666,"lab-leader":777,"growth":888,"weekly":999}.
       Tags must already exist in Kit. Unknown interests fall back to "general".
 
 Conditions:
@@ -130,13 +130,16 @@ Resources:
           }
           async function addToKit(b){
             const email=String(b.Email||"").trim();
-            if(!process.env.KIT_API_KEY||b._subscribe!=="yes"||!EMAIL_RE.test(email))return;
+            if(!process.env.KIT_API_KEY||b._subscribe!=="yes"||!EMAIL_RE.test(email)){
+              if(b._interest==="weekly")throw new Error("Weekly signup not sent to Kit");
+              return;
+            }
             const s={email_address:email},n=String(b.Name||"").trim().split(/\s+/)[0];
             if(n)s.first_name=n.slice(0,100);
             await kit("subscribers",s);
             let ids={};try{ids=JSON.parse(process.env.KIT_TAG_IDS||"{}");}catch(_){}
             const id=ids[b._interest]||ids.general;
-            if(id)await kit("tags/"+id+"/subscribers",{email_address:email});
+            if(id)await kit("tags/"+id+"/subscribers",{email_address:email}).catch(console.error);
           }
           exports.handler=async(e)=>{
             try{
@@ -164,7 +167,11 @@ Resources:
                   Body:{Text:{Data:lines.slice(0,150000)}}}}
               })),addToKit(b)]);
               if(k.status==="rejected")console.error(k.reason);
-              if(m.status==="rejected")throw m.reason;
+              /* The Weekly succeeds or fails on Kit; other forms on the email */
+              if(b._interest==="weekly"){
+                if(m.status==="rejected")console.error(m.reason);
+                if(k.status==="rejected")return{statusCode:502,body:'{"ok":false}'};
+              }else if(m.status==="rejected")throw m.reason;
               return{statusCode:200,headers:{"Content-Type":"application/json"},body:'{"ok":true}'};
             }catch(err){
               console.error(err);

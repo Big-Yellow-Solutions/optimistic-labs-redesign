@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>/* redirect old .html URLs to their clean path (GitHub Pages has no server-side redirects) */(function(){var p=location.pathname;if(p.slice(-5)===".html"){var c=p.slice(0,-5).replace(/\/index$/,"")||"/";history.replaceState(null,"",c+location.search+location.hash);}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>The Weekly · Optimistic Labs</title>
+<link rel="canonical" href="https://optimisticlabs.com/weekly" />
+<meta name="description" content="One email a week for people who build community and trust: a big idea, people worth knowing, opportunities, and one small thing to try." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://optimisticlabs.com/weekly" />
+<meta property="og:title" content="The Weekly · Optimistic Labs" />
+<meta property="og:description" content="One email a week for people who build community and trust: a big idea, people worth knowing, opportunities, and one small thing to try." />
+<meta property="og:image" content="https://optimisticlabs.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Weekly · Optimistic Labs" />
+<meta name="twitter:description" content="One email a week for people who build community and trust: a big idea, people worth knowing, opportunities, and one small thing to try." />
+<meta name="twitter:image" content="https://optimisticlabs.com/assets/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/brand.css" />
+<style>
+/* ===== The Weekly: one purple screen, then the footer ===== */
+body{display:flex;flex-direction:column;min-height:100vh;background:var(--violet-deep)}
+.wk-screen{flex:1 0 auto;display:flex;flex-direction:column;color:#fff;padding:0 clamp(22px,5vw,64px)}
+.wk-head,.wk-main{width:100%;max-width:1120px;margin:0 auto}
+.wk-head{height:84px;display:flex;align-items:center}
+.wk-head img{height:48px;width:auto}
+.wk-head a:focus-visible{outline-color:#fff}
+.wk-main{flex:1 0 auto;display:flex;flex-wrap:wrap;align-content:center;align-items:center;gap:clamp(36px,5vw,72px);
+  padding:clamp(32px,5vw,64px) 0 clamp(56px,8vw,104px)}
+.wk-copy{flex:1.35 1 320px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.wk-kicker{font-weight:600;color:#d9d4fd}
+.wk-copy h1{color:#fff;font-size:clamp(44px,6vw,76px);text-wrap:balance}
+.wk-copy h1 .em-italic{font-size:1.1em;color:var(--violet-light)}
+.wk-copy .lead{max-width:34em;color:#eceafe}
+.wk-card{flex:1 1 320px;min-width:0}
+.footer{flex:none}
+</style>
+<script src="/assets/consent.js"></script>
+</head>
+<body>
+
+<div class="wk-screen">
+  <header class="wk-head">
+    <a href="/" aria-label="Optimistic Labs home"><img src="/assets/ol-logo-white.svg" alt="Optimistic Labs" /></a>
+  </header>
+  <main class="wk-main">
+    <div class="wk-copy">
+      <p class="wk-kicker">The Weekly from Optimistic Labs</p>
+      <h1>Optimism you can <em class="em-italic">use</em>, every week.</h1>
+      <p class="lead">One email for people who build community and trust for a living. A big idea to chew on, people worth knowing, opportunities worth a look, and one small thing to try.</p>
+    </div>
+    <div class="wk-card" id="subscribe">
+      <div data-weekly-form="page" data-weekly-page="Weekly page"></div>
+    </div>
+  </main>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-site-footer></footer>
+
+<script src="/assets/site.js"></script>
+</body>
+</html>
