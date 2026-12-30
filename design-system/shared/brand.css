@@ -35,13 +35,14 @@ img{display:block;max-width:100%}
 
 /* ---------- type ---------- */
 h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.07;letter-spacing:-.015em;color:var(--ink)}
-.display{font-size:var(--display)}
+.display{font-size:var(--display);line-height:1.14}
 .h-sec{font-size:var(--h-sec);margin-bottom:20px}
 h3{font-size:var(--h3)}
 p{max-width:64ch}
 .lead{font-size:20px;line-height:1.55;color:var(--ink-soft)}
-.em-italic{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--violet)}
-.display .em-italic{font-size:1.12em;line-height:1}
+/* line-height:0 keeps the serif accent word from making its line taller than the rest; spacing comes from the surrounding text */
+.em-italic{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--violet);line-height:0}
+.display .em-italic{font-size:1.12em}
 .on-dark .em-italic,.hero .em-italic,.band .em-italic{color:var(--violet-light)}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--violet);margin-bottom:22px}
 .eyebrow .star{width:12px;height:12px;flex:none}
