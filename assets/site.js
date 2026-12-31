@@ -29,7 +29,7 @@
   var INTEREST_BY_PAGE = {
     'faith':'faith','democracy':'democracy','impact':'impact',
     'israel':'israel',
-    'data-ai-lab-82b31ab19bee10':'data',
+    'data-ai':'data',
     'become-a-lab-leader':'lab-leader','lab-leader-application':'lab-leader','lab-leader-quiz':'lab-leader'
   };
   var pageInterest = INTEREST_BY_PAGE[thisPage.replace(/\.html$/,'')];
